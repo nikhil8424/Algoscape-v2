@@ -1,0 +1,4937 @@
+[
+  {
+    "id": "prod-audio-01",
+    "name": "AeroTune Flight ANC Wireless Headphones",
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "merchantId": "m-soundcraft",
+    "merchantName": "SoundCraft Audio Labs",
+    "price": 4499,
+    "originalPrice": 7999,
+    "discountPercentage": 43,
+    "rating": 4.8,
+    "reviewCount": 3840,
+    "brand": "AeroTune",
+    "features": [
+      "Active Noise Cancellation (ANC 35dB)",
+      "60hr Battery Life",
+      "Foldable Compact Travel Pouch",
+      "Quick Charge 10min=5hr",
+      "Bluetooth 5.3 Multipoint"
+    ],
+    "description": "Engineered specifically for travel and daily commute with hybrid active noise cancellation and ergonomic memory-foam ear cushions.",
+    "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 92,
+    "recencyScore": 88,
+    "qualityScore": 94,
+    "offerScore": 89,
+    "merchantReliabilityScore": 96,
+    "tags": [
+      "wireless",
+      "headphones",
+      "anc",
+      "travel",
+      "noise-cancelling",
+      "budget-friendly",
+      "battery",
+      "portable",
+      "foldable"
+    ],
+    "targetAudience": [
+      "Travelers",
+      "Commuters",
+      "Students"
+    ],
+    "useCases": [
+      "Travel",
+      "Work",
+      "Commute",
+      "Study"
+    ]
+  },
+  {
+    "id": "prod-audio-02",
+    "name": "BassPulse Pro Wireless Over-Ear Headphones",
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "merchantId": "m-soundcraft",
+    "merchantName": "SoundCraft Audio Labs",
+    "price": 3899,
+    "originalPrice": 5999,
+    "discountPercentage": 35,
+    "rating": 4.5,
+    "reviewCount": 2190,
+    "brand": "BassPulse",
+    "features": [
+      "Extra Bass 40mm Drivers",
+      "40hr Playback",
+      "Padded Headband",
+      "Built-in Mic with ENC",
+      "Voice Assistant Support"
+    ],
+    "description": "Dynamic bass-boosted sound with lightweight over-ear comfort and all-day endurance.",
+    "imageUrl": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 85,
+    "recencyScore": 72,
+    "qualityScore": 86,
+    "offerScore": 78,
+    "merchantReliabilityScore": 96,
+    "tags": [
+      "wireless",
+      "headphones",
+      "bass",
+      "travel",
+      "over-ear",
+      "mic"
+    ],
+    "targetAudience": [
+      "Music lovers",
+      "Commuters"
+    ],
+    "useCases": [
+      "Music",
+      "Travel",
+      "Casual listening"
+    ]
+  },
+  {
+    "id": "prod-audio-03",
+    "name": "SoundMatrix Studio Elite ANC Headphones",
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "merchantId": "m-bytetech",
+    "merchantName": "ByteTech Computing",
+    "price": 8999,
+    "originalPrice": 12999,
+    "discountPercentage": 30,
+    "rating": 4.9,
+    "reviewCount": 1420,
+    "brand": "SoundMatrix",
+    "features": [
+      "High-Res LDAC Audio",
+      "Hybrid 42dB Adaptive ANC",
+      "Spatial Audio Gyro",
+      "70hr Battery",
+      "Aluminum Alloy Build"
+    ],
+    "description": "Audiophile-grade studio acoustic profiling with adaptive environmental noise suppression and luxurious calfskin headband.",
+    "imageUrl": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 79,
+    "recencyScore": 95,
+    "qualityScore": 98,
+    "offerScore": 68,
+    "merchantReliabilityScore": 94,
+    "tags": [
+      "wireless",
+      "headphones",
+      "anc",
+      "audiophile",
+      "studio",
+      "premium",
+      "high-res"
+    ],
+    "targetAudience": [
+      "Audiophiles",
+      "Producers",
+      "Frequent Flyers"
+    ],
+    "useCases": [
+      "Studio mixing",
+      "Long flights",
+      "Hi-Fi listening"
+    ]
+  },
+  {
+    "id": "prod-audio-04",
+    "name": "AirFlow Lite Neckband Wireless Earphones",
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "merchantId": "m-nexusflow",
+    "merchantName": "NexusFlow IoT & Gadgets",
+    "price": 1899,
+    "originalPrice": 2999,
+    "discountPercentage": 36,
+    "rating": 4.2,
+    "reviewCount": 880,
+    "brand": "AirFlow",
+    "features": [
+      "Magnetic Earbuds",
+      "IPX5 Sweatproof",
+      "30hr Playtime",
+      "Environmental Noise Cancellation",
+      "Ultra-flexible silicone"
+    ],
+    "description": "Featherlight silicone neckband designed for workout stability and on-the-go travel mobility.",
+    "imageUrl": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 71,
+    "recencyScore": 81,
+    "qualityScore": 79,
+    "offerScore": 84,
+    "merchantReliabilityScore": 82,
+    "tags": [
+      "wireless",
+      "neckband",
+      "earphones",
+      "sweatproof",
+      "travel",
+      "budget"
+    ],
+    "targetAudience": [
+      "Joggers",
+      "Daily commuters"
+    ],
+    "useCases": [
+      "Running",
+      "Commuting",
+      "Calls"
+    ]
+  },
+  {
+    "id": "prod-audio-05",
+    "name": "UrbanPod True Wireless ANC Earbuds",
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "merchantId": "m-soundcraft",
+    "merchantName": "SoundCraft Audio Labs",
+    "price": 2999,
+    "originalPrice": 4999,
+    "discountPercentage": 40,
+    "rating": 4.6,
+    "reviewCount": 4210,
+    "brand": "UrbanPod",
+    "features": [
+      "Active Noise Cancellation",
+      "Transparency Mode",
+      "Qi Wireless Charging",
+      "32hr Total Battery",
+      "Quad-mic Call Clarity"
+    ],
+    "description": "Pocket-sized true wireless earbuds with crisp mids, rich bass and seamless travel convenience.",
+    "imageUrl": "https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 94,
+    "recencyScore": 90,
+    "qualityScore": 91,
+    "offerScore": 92,
+    "merchantReliabilityScore": 96,
+    "tags": [
+      "earbuds",
+      "tws",
+      "wireless",
+      "anc",
+      "travel",
+      "pocket",
+      "budget-friendly"
+    ],
+    "targetAudience": [
+      "Youth",
+      "Travelers",
+      "Office workers"
+    ],
+    "useCases": [
+      "Transit",
+      "Gym",
+      "Zoom calls"
+    ]
+  },
+  {
+    "id": "prod-audio-06",
+    "name": "SonicTraveler Noise-Isolating Foldable Cans",
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "merchantId": "m-aerotravel",
+    "merchantName": "AeroTravel Expeditions",
+    "price": 4999,
+    "originalPrice": 6499,
+    "discountPercentage": 23,
+    "rating": 4.7,
+    "reviewCount": 960,
+    "brand": "SonicTraveler",
+    "features": [
+      "Passive 30dB Isolation",
+      "Hard Shell Travel Case Included",
+      "Aircraft Dual-Pin Adapter",
+      "Braided Detachable Cable",
+      "50hr Wireless Battery"
+    ],
+    "description": "Custom travel bundle with airline adapter and rigid protective case for long haul flights.",
+    "imageUrl": "https://images.unsplash.com/photo-1545127398-14699f92334b?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 80,
+    "recencyScore": 84,
+    "qualityScore": 92,
+    "offerScore": 76,
+    "merchantReliabilityScore": 89,
+    "tags": [
+      "travel",
+      "headphones",
+      "airline-adapter",
+      "hard-case",
+      "flight",
+      "wireless"
+    ],
+    "targetAudience": [
+      "Frequent flyers",
+      "Nomads"
+    ],
+    "useCases": [
+      "Flights",
+      "Train travel",
+      "Hotel work"
+    ]
+  },
+  {
+    "id": "prod-comp-01",
+    "name": "ByteBook Pro 14 AI Developer Edition",
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "merchantId": "m-bytetech",
+    "merchantName": "ByteTech Computing",
+    "price": 68999,
+    "originalPrice": 84999,
+    "discountPercentage": 18,
+    "rating": 4.8,
+    "reviewCount": 1650,
+    "brand": "ByteBook",
+    "features": [
+      "Intel Core i7 13th Gen / 16-Core",
+      "16GB DDR5 5600MHz RAM",
+      "1TB NVMe PCIe 4.0 SSD",
+      "14-inch 2.8K 120Hz OLED Display",
+      "Backlit Developer Keyboard (1.5mm key travel)",
+      "Thunderbolt 4 + Linux Ready"
+    ],
+    "description": "High-efficiency compiling powerhouse built for software engineers, CS students, and multi-container Docker workloads under ₹70,000.",
+    "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 93,
+    "recencyScore": 94,
+    "qualityScore": 96,
+    "offerScore": 85,
+    "merchantReliabilityScore": 94,
+    "tags": [
+      "laptop",
+      "programming",
+      "developer",
+      "coding",
+      "college",
+      "oled",
+      "16gb",
+      "i7",
+      "portable",
+      "fast"
+    ],
+    "targetAudience": [
+      "Developers",
+      "CS Students",
+      "Engineers"
+    ],
+    "useCases": [
+      "Coding",
+      "Web development",
+      "Docker",
+      "College assignments",
+      "Data analysis"
+    ]
+  },
+  {
+    "id": "prod-comp-02",
+    "name": "CampusCode Thin & Light Ryzen 7 Laptop",
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "merchantId": "m-bytetech",
+    "merchantName": "ByteTech Computing",
+    "price": 54999,
+    "originalPrice": 69999,
+    "discountPercentage": 21,
+    "rating": 4.6,
+    "reviewCount": 2310,
+    "brand": "CampusCode",
+    "features": [
+      "AMD Ryzen 7 7730U 8-Core/16-Thread",
+      "16GB RAM",
+      "512GB SSD",
+      "15.6-inch FHD Anti-Glare IPS",
+      "12hr Battery Life",
+      "1.45kg Weight"
+    ],
+    "description": "Balanced college companion delivering exceptional battery longevity, silent cooling, and rapid multi-tab code compilation.",
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 89,
+    "recencyScore": 82,
+    "qualityScore": 90,
+    "offerScore": 88,
+    "merchantReliabilityScore": 94,
+    "tags": [
+      "laptop",
+      "college",
+      "programming",
+      "ryzen7",
+      "lightweight",
+      "long-battery",
+      "student-budget"
+    ],
+    "targetAudience": [
+      "University students",
+      "Junior coders"
+    ],
+    "useCases": [
+      "College lectures",
+      "Programming",
+      "Project work",
+      "Zoom calls"
+    ]
+  },
+  {
+    "id": "prod-comp-03",
+    "name": "ApexCraft Titan Creator RTX Studio Laptop",
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "merchantId": "m-bytetech",
+    "merchantName": "ByteTech Computing",
+    "price": 114999,
+    "originalPrice": 139999,
+    "discountPercentage": 17,
+    "rating": 4.9,
+    "reviewCount": 680,
+    "brand": "ApexCraft",
+    "features": [
+      "Intel Core i9 14900HX",
+      "NVIDIA RTX 4070 8GB GDDR6",
+      "32GB DDR5 RAM",
+      "16-inch 4K Mini-LED 165Hz Display",
+      "Vapor Chamber Cooling"
+    ],
+    "description": "Ultimate workstation for heavy 3D rendering, machine learning model training, and game development.",
+    "imageUrl": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 74,
+    "recencyScore": 98,
+    "qualityScore": 99,
+    "offerScore": 65,
+    "merchantReliabilityScore": 94,
+    "tags": [
+      "laptop",
+      "gaming",
+      "creator",
+      "rtx4070",
+      "32gb",
+      "i9",
+      "ml",
+      "heavy-rendering"
+    ],
+    "targetAudience": [
+      "ML Engineers",
+      "3D Animators",
+      "Game Devs"
+    ],
+    "useCases": [
+      "Deep learning",
+      "4K Video editing",
+      "AAA Gaming"
+    ]
+  },
+  {
+    "id": "prod-comp-04",
+    "name": "UltraLite SlimBook 13 Education",
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "merchantId": "m-eduspark",
+    "merchantName": "EduSpark Digital Academy",
+    "price": 34999,
+    "originalPrice": 42999,
+    "discountPercentage": 18,
+    "rating": 4.4,
+    "reviewCount": 1890,
+    "brand": "UltraLite",
+    "features": [
+      "Intel Core i3 12th Gen",
+      "8GB RAM",
+      "256GB NVMe SSD",
+      "13.3-inch FHD IPS Screen",
+      "All-Metal Unibody",
+      "USB-C 65W PD Fast Charging"
+    ],
+    "description": "Entry-level ultraportable laptop tailored for school coursework, Python coding primers, and online research.",
+    "imageUrl": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 82,
+    "recencyScore": 75,
+    "qualityScore": 84,
+    "offerScore": 86,
+    "merchantReliabilityScore": 95,
+    "tags": [
+      "laptop",
+      "student",
+      "budget",
+      "lightweight",
+      "basic-coding",
+      "python"
+    ],
+    "targetAudience": [
+      "High school students",
+      "Beginner coders"
+    ],
+    "useCases": [
+      "Python practice",
+      "Web browsing",
+      "Document writing"
+    ]
+  },
+  {
+    "id": "prod-fit-01",
+    "name": "Velocity CloudStride Road Running Shoes",
+    "category": "Fitness & Sports",
+    "subcategory": "Running Shoes",
+    "merchantId": "m-velocity",
+    "merchantName": "Velocity Sports & Athletics",
+    "price": 3499,
+    "originalPrice": 5999,
+    "discountPercentage": 41,
+    "rating": 4.8,
+    "reviewCount": 3120,
+    "brand": "Velocity",
+    "features": [
+      "Dual-Density Nitrogen Cloud Foam",
+      "Engineered Breathable Jacquard Mesh",
+      "Ortholite Comfort Insole",
+      "Durable High-Abrasion Rubber Outsole",
+      "Reflective Night Strips"
+    ],
+    "description": "The definitive daily trainer for beginners and 10k runners featuring max cushioning, shock reduction, and joint-protective heel bevel.",
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 95,
+    "recencyScore": 91,
+    "qualityScore": 95,
+    "offerScore": 91,
+    "merchantReliabilityScore": 91,
+    "tags": [
+      "running",
+      "shoes",
+      "cushioning",
+      "beginners",
+      "marathon",
+      "breathable",
+      "comfort",
+      "foam"
+    ],
+    "targetAudience": [
+      "Beginner runners",
+      "Joggers",
+      "Gym goers"
+    ],
+    "useCases": [
+      "5K/10K Runs",
+      "Morning jogging",
+      "Treadmill",
+      "Walking"
+    ]
+  },
+  {
+    "id": "prod-fit-02",
+    "name": "AeroGlide Ultra Cushion Marathon Shoes",
+    "category": "Fitness & Sports",
+    "subcategory": "Running Shoes",
+    "merchantId": "m-velocity",
+    "merchantName": "Velocity Sports & Athletics",
+    "price": 4999,
+    "originalPrice": 7499,
+    "discountPercentage": 33,
+    "rating": 4.7,
+    "reviewCount": 1450,
+    "brand": "AeroGlide",
+    "features": [
+      "Carbon Composite Energy Plate",
+      "Supercritical EVA Midsole",
+      "Seamless Knit Upper",
+      "Continental Grip Compound",
+      "Drop 8mm for Forward Momentum"
+    ],
+    "description": "Propulsive long-distance racing shoe designed for marathon training and maximum energy return.",
+    "imageUrl": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 86,
+    "recencyScore": 89,
+    "qualityScore": 94,
+    "offerScore": 79,
+    "merchantReliabilityScore": 91,
+    "tags": [
+      "running",
+      "shoes",
+      "carbon-plate",
+      "marathon",
+      "cushioning",
+      "speed"
+    ],
+    "targetAudience": [
+      "Intermediate runners",
+      "Marathoners"
+    ],
+    "useCases": [
+      "Half marathon",
+      "Speed workouts",
+      "Road racing"
+    ]
+  },
+  {
+    "id": "prod-fit-03",
+    "name": "FlexFit Everyday Trainer Cross-Fit Sneaker",
+    "category": "Fitness & Sports",
+    "subcategory": "Running Shoes",
+    "merchantId": "m-urbanfit",
+    "merchantName": "UrbanFit Activewear",
+    "price": 2199,
+    "originalPrice": 3499,
+    "discountPercentage": 37,
+    "rating": 4.4,
+    "reviewCount": 2200,
+    "brand": "FlexFit",
+    "features": [
+      "Wide Toe Box",
+      "High Grip Lateral Stabilizer",
+      "Memory Foam Footbed",
+      "Machine Washable",
+      "Flexible Forefoot Grooves"
+    ],
+    "description": "Versatile gym sneaker suited for light running, HIIT training, squats, and casual outdoor strolls.",
+    "imageUrl": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 88,
+    "recencyScore": 78,
+    "qualityScore": 82,
+    "offerScore": 89,
+    "merchantReliabilityScore": 84,
+    "tags": [
+      "sneakers",
+      "cross-fit",
+      "gym",
+      "beginner",
+      "affordable",
+      "wide-toe"
+    ],
+    "targetAudience": [
+      "Gym beginners",
+      "Walkers"
+    ],
+    "useCases": [
+      "Gym workouts",
+      "Treadmill walking",
+      "Casual daily wear"
+    ]
+  },
+  {
+    "id": "prod-fit-04",
+    "name": "TrailVenture Waterproof Rugged Hiking Shoes",
+    "category": "Fitness & Sports",
+    "subcategory": "Running Shoes",
+    "merchantId": "m-aerotravel",
+    "merchantName": "AeroTravel Expeditions",
+    "price": 5899,
+    "originalPrice": 8499,
+    "discountPercentage": 30,
+    "rating": 4.9,
+    "reviewCount": 760,
+    "brand": "TrailVenture",
+    "features": [
+      "GORE-TEX Waterproof Membrane",
+      "Vibram Megagrip 5mm Lugs",
+      "Rock Protection Plate",
+      "Reinforced Toe Cap",
+      "Speed Lacing System"
+    ],
+    "description": "All-terrain off-road trail running and mountain trekking footwear engineered for mud, gravel, and wet stones.",
+    "imageUrl": "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 76,
+    "recencyScore": 85,
+    "qualityScore": 97,
+    "offerScore": 72,
+    "merchantReliabilityScore": 89,
+    "tags": [
+      "trail",
+      "hiking",
+      "waterproof",
+      "vibram",
+      "rugged",
+      "outdoor"
+    ],
+    "targetAudience": [
+      "Trekkers",
+      "Trail runners",
+      "Explorers"
+    ],
+    "useCases": [
+      "Mountain trekking",
+      "Muddy trail runs",
+      "Monsoon hikes"
+    ]
+  },
+  {
+    "id": "prod-home-01",
+    "name": "BaristaTouch 15-Bar Espresso & Cappuccino Maker",
+    "category": "Home & Kitchen",
+    "subcategory": "Espresso Makers",
+    "merchantId": "m-lumina",
+    "merchantName": "Lumina Living & Kitchen",
+    "price": 13999,
+    "originalPrice": 19999,
+    "discountPercentage": 30,
+    "rating": 4.8,
+    "reviewCount": 1820,
+    "brand": "BaristaTouch",
+    "features": [
+      "Italian 15-Bar ULKA High-Pressure Pump",
+      "ThermoBlock Fast 45s Heating",
+      "Commercial Steam Wand for Microfoam Latte Art",
+      "Dual Temperature Control",
+      "1.5L Detachable Water Reservoir"
+    ],
+    "description": "Compact café-grade stainless steel espresso machine with precision steam frother for silky flat whites and lattes under ₹15,000.",
+    "imageUrl": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 92,
+    "qualityScore": 96,
+    "offerScore": 84,
+    "merchantReliabilityScore": 93,
+    "tags": [
+      "espresso",
+      "coffee",
+      "cappuccino",
+      "barista",
+      "kitchen",
+      "latte",
+      "steamer",
+      "thermoblock"
+    ],
+    "targetAudience": [
+      "Coffee enthusiasts",
+      "Home baristas",
+      "Remote workers"
+    ],
+    "useCases": [
+      "Morning espresso",
+      "Latte art",
+      "Hosting guests"
+    ]
+  },
+  {
+    "id": "prod-home-02",
+    "name": "AromaPour Precision Electric Gooseneck Kettle",
+    "category": "Home & Kitchen",
+    "subcategory": "Espresso Makers",
+    "merchantId": "m-lumina",
+    "merchantName": "Lumina Living & Kitchen",
+    "price": 3999,
+    "originalPrice": 5499,
+    "discountPercentage": 27,
+    "rating": 4.7,
+    "reviewCount": 940,
+    "brand": "AromaPour",
+    "features": [
+      "Exact ±1°C Digital Temperature Dial",
+      "0.8L Food-Grade 304 Stainless Steel",
+      "Counterbalanced Ergonomic Grip",
+      "60min Keep-Warm Function",
+      "Stopwatch Brewing Timer"
+    ],
+    "description": "Pour-over specialist kettle with controlled flow gooseneck spout for artisanal V60, Aeropress, and specialty tea.",
+    "imageUrl": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 83,
+    "recencyScore": 86,
+    "qualityScore": 93,
+    "offerScore": 77,
+    "merchantReliabilityScore": 93,
+    "tags": [
+      "kettle",
+      "coffee",
+      "pour-over",
+      "gooseneck",
+      "temperature-control",
+      "tea"
+    ],
+    "targetAudience": [
+      "Specialty coffee brewers",
+      "Tea connoisseurs"
+    ],
+    "useCases": [
+      "V60 pour-over",
+      "Manual brewing",
+      "Green tea infusion"
+    ]
+  },
+  {
+    "id": "prod-home-03",
+    "name": "PureBreeze HEPA H13 Smart Air Purifier",
+    "category": "Home & Kitchen",
+    "subcategory": "Air Purifiers",
+    "merchantId": "m-lumina",
+    "merchantName": "Lumina Living & Kitchen",
+    "price": 8499,
+    "originalPrice": 12999,
+    "discountPercentage": 34,
+    "rating": 4.6,
+    "reviewCount": 2450,
+    "brand": "PureBreeze",
+    "features": [
+      "Medical Grade True HEPA H13 Filter (99.97%)",
+      "Activated Carbon Odor Trap",
+      "Real-time PM2.5 Laser Sensor",
+      "Silent Sleep Mode (22dB)",
+      "Coverage up to 450 sq ft"
+    ],
+    "description": "Essential indoor air purification system eliminating dust mites, smoke, pollen, and volatile organic compounds.",
+    "imageUrl": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 89,
+    "recencyScore": 80,
+    "qualityScore": 91,
+    "offerScore": 87,
+    "merchantReliabilityScore": 93,
+    "tags": [
+      "air-purifier",
+      "hepa",
+      "pm2.5",
+      "allergies",
+      "smoke",
+      "quiet"
+    ],
+    "targetAudience": [
+      "Allergy sufferers",
+      "Urban households",
+      "Parents"
+    ],
+    "useCases": [
+      "Bedroom air cleaning",
+      "Living room smog defense",
+      "Pet dander removal"
+    ]
+  },
+  {
+    "id": "prod-game-01",
+    "name": "CyberStrike Pro Wireless 8K Gaming Mouse",
+    "category": "Gaming",
+    "subcategory": "Gaming Mice",
+    "merchantId": "m-horizon",
+    "merchantName": "Horizon Gaming Gears",
+    "price": 4299,
+    "originalPrice": 6499,
+    "discountPercentage": 33,
+    "rating": 4.8,
+    "reviewCount": 1980,
+    "brand": "CyberStrike",
+    "features": [
+      "PAW3395 26,000 DPI Optical Sensor",
+      "True 8000Hz Polling Rate",
+      "49g Featherweight Magnesium Shell",
+      "Optical Switches 100M Clicks",
+      "Lag-Free 2.4GHz Wireless + BT"
+    ],
+    "description": "Esports tournament weapon crafted for flawless micro-flicks, zero click latency, and sub-50g competitive agility.",
+    "imageUrl": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 93,
+    "recencyScore": 97,
+    "qualityScore": 95,
+    "offerScore": 82,
+    "merchantReliabilityScore": 92,
+    "tags": [
+      "gaming",
+      "mouse",
+      "wireless",
+      "8khz",
+      "esports",
+      "lightweight",
+      "sensor",
+      "competitive"
+    ],
+    "targetAudience": [
+      "FPS Gamers",
+      "Esports pros",
+      "Streamers"
+    ],
+    "useCases": [
+      "Valorant",
+      "CS2",
+      "Apex Legends",
+      "Overwatch"
+    ]
+  },
+  {
+    "id": "prod-game-02",
+    "name": "MechTactile 75% Custom Gasket Mechanical Keyboard",
+    "category": "Gaming",
+    "subcategory": "Mechanical Keyboards",
+    "merchantId": "m-horizon",
+    "merchantName": "Horizon Gaming Gears",
+    "price": 6499,
+    "originalPrice": 8999,
+    "discountPercentage": 27,
+    "rating": 4.9,
+    "reviewCount": 1240,
+    "brand": "MechTactile",
+    "features": [
+      "Hot-Swappable Pre-Lubed Linear Switches",
+      "Poron Gasket Mount Sound Dampening",
+      "CNC Aluminum Rotary Volume Knob",
+      "South-Facing Per-Key RGB",
+      "PBT Double-Shot Keycaps"
+    ],
+    "description": "Thocky acoustic profile with premium flex-cut PCB and tri-mode wireless connectivity for mac and windows.",
+    "imageUrl": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 93,
+    "qualityScore": 98,
+    "offerScore": 78,
+    "merchantReliabilityScore": 92,
+    "tags": [
+      "keyboard",
+      "mechanical",
+      "custom",
+      "hot-swappable",
+      "gasket",
+      "rgb",
+      "gaming",
+      "typing"
+    ],
+    "targetAudience": [
+      "Keyboard enthusiasts",
+      "Programmers",
+      "Gamers"
+    ],
+    "useCases": [
+      "Typing sessions",
+      "Coding",
+      "Competitive gaming"
+    ]
+  },
+  {
+    "id": "prod-edu-01",
+    "name": "SparkTab 11 Pro Study & Note Tablet with Stylus",
+    "category": "Education & Study",
+    "subcategory": "Tablets",
+    "merchantId": "m-eduspark",
+    "merchantName": "EduSpark Digital Academy",
+    "price": 26999,
+    "originalPrice": 34999,
+    "discountPercentage": 22,
+    "rating": 4.7,
+    "reviewCount": 1540,
+    "brand": "SparkTab",
+    "features": [
+      "11-inch 2K Paper-Like Anti-Glare Screen",
+      "4096-Level Pressure Stylus Included",
+      "8GB RAM + 128GB Storage",
+      "Quad Stereo Speakers with Dolby Atmos",
+      "8000mAh Battery with 33W Fast Charge",
+      "Split-Screen Multi-tasking Note App"
+    ],
+    "description": "Dedicated study tablet engineered for textbook reading, handwritten math formulas, lecture annotations, and online courses under ₹30,000.",
+    "imageUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 90,
+    "recencyScore": 88,
+    "qualityScore": 93,
+    "offerScore": 81,
+    "merchantReliabilityScore": 95,
+    "tags": [
+      "tablet",
+      "stylus",
+      "study",
+      "notes",
+      "college",
+      "paper-like",
+      "education",
+      "pdf",
+      "under-30k"
+    ],
+    "targetAudience": [
+      "Students",
+      "UPSC Aspirants",
+      "Teachers",
+      "Architects"
+    ],
+    "useCases": [
+      "Handwritten notes",
+      "Reading research papers",
+      "Online classes",
+      "Sketching"
+    ]
+  },
+  {
+    "id": "prod-edu-02",
+    "name": "LuminaRead Glow 6.8-inch E-Ink Reader",
+    "category": "Education & Study",
+    "subcategory": "E-Readers",
+    "merchantId": "m-stellarbooks",
+    "merchantName": "Stellar Press & Media",
+    "price": 10999,
+    "originalPrice": 13999,
+    "discountPercentage": 21,
+    "rating": 4.9,
+    "reviewCount": 2890,
+    "brand": "LuminaRead",
+    "features": [
+      "300 PPI High-Contrast Carta 1200 Display",
+      "Adjustable Warm Amber Frontlight",
+      "IPX8 Waterproof Bath Reading",
+      "10-Week Battery Life",
+      "Built-in Dictionary & Vocabulary Builder"
+    ],
+    "description": "Zero glare electronic ink display reading device for immersive non-distracted book consumption and technical documentation.",
+    "imageUrl": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 89,
+    "recencyScore": 84,
+    "qualityScore": 98,
+    "offerScore": 75,
+    "merchantReliabilityScore": 97,
+    "tags": [
+      "e-reader",
+      "e-ink",
+      "books",
+      "reading",
+      "battery",
+      "waterproof",
+      "study"
+    ],
+    "targetAudience": [
+      "Book lovers",
+      "Researchers",
+      "Students"
+    ],
+    "useCases": [
+      "Novel reading",
+      "Documentation study",
+      "Bedtime reading"
+    ]
+  },
+  {
+    "id": "prod-trav-01",
+    "name": "NomadVault 35L Expandable Cabin Travel Backpack",
+    "category": "Travel & Luggage",
+    "subcategory": "Backpacks",
+    "merchantId": "m-aerotravel",
+    "merchantName": "AeroTravel Expeditions",
+    "price": 3899,
+    "originalPrice": 5999,
+    "discountPercentage": 35,
+    "rating": 4.8,
+    "reviewCount": 2780,
+    "brand": "NomadVault",
+    "features": [
+      "180° Clamshell TSA Opening",
+      "Separate Padded 16-inch Laptop Compartment",
+      "Waterproof 1000D Cordura Nylon",
+      "Hidden Anti-Theft Passport Pocket",
+      "Luggage Pass-Through Strap"
+    ],
+    "description": "The ultimate flight carry-on backpack designed to bypass checked luggage fees with ergonomic load-lifter shoulder straps.",
+    "imageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 94,
+    "recencyScore": 92,
+    "qualityScore": 96,
+    "offerScore": 88,
+    "merchantReliabilityScore": 89,
+    "tags": [
+      "backpack",
+      "travel",
+      "cabin-bag",
+      "laptop-bag",
+      "waterproof",
+      "clamshell",
+      "nomad"
+    ],
+    "targetAudience": [
+      "Digital nomads",
+      "Business travelers",
+      "Weekend backpackers"
+    ],
+    "useCases": [
+      "Flight carry-on",
+      "Weekend getaways",
+      "Daily tech commute"
+    ]
+  },
+  {
+    "id": "prod-trav-02",
+    "name": "AeroCharge 25,000mAh 100W Flight-Approved Power Bank",
+    "category": "Travel & Luggage",
+    "subcategory": "Power Banks",
+    "merchantId": "m-nexusflow",
+    "merchantName": "NexusFlow IoT & Gadgets",
+    "price": 4499,
+    "originalPrice": 6999,
+    "discountPercentage": 35,
+    "rating": 4.7,
+    "reviewCount": 1620,
+    "brand": "AeroCharge",
+    "features": [
+      "100W USB-C PD Fast Charging (Laptop Capable)",
+      "Smart TFT Status Display Screen",
+      "25,000mAh Airline TSA Compliant (92.5Wh)",
+      "Triple Port Simultaneous Output",
+      "Aircraft Aluminum Enclosure"
+    ],
+    "description": "Power your MacBook, laptop, drone, and smartphone simultaneously in mid-air with total safety compliance.",
+    "imageUrl": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 95,
+    "qualityScore": 94,
+    "offerScore": 86,
+    "merchantReliabilityScore": 82,
+    "tags": [
+      "power-bank",
+      "fast-charging",
+      "100w",
+      "travel",
+      "laptop-charger",
+      "airline-safe"
+    ],
+    "targetAudience": [
+      "Travelers",
+      "Photographers",
+      "Remote workers"
+    ],
+    "useCases": [
+      "In-flight charging",
+      "Outdoor camping",
+      "Airport delays"
+    ]
+  },
+  {
+    "id": "prod-book-01",
+    "name": "Designing Data-Intensive & AI Applications (Hardcover)",
+    "category": "Books & Media",
+    "subcategory": "Tech & Coding",
+    "merchantId": "m-stellarbooks",
+    "merchantName": "Stellar Press & Media",
+    "price": 1499,
+    "originalPrice": 2199,
+    "discountPercentage": 31,
+    "rating": 4.9,
+    "reviewCount": 4120,
+    "brand": "Stellar Tech Press",
+    "features": [
+      "Distributed Consensus & Replication",
+      "Storage Engines & Partitioning",
+      "Stream Processing & Event Sourcing",
+      "Illustrated Architecture Blueprints",
+      "Premium Acid-Free Archival Paper"
+    ],
+    "description": "The definitive handbook for backend architects, distributed systems developers, and platform engineers.",
+    "imageUrl": "https://images.unsplash.com/photo-1532012164546-f432f2e3edd4?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 96,
+    "recencyScore": 82,
+    "qualityScore": 99,
+    "offerScore": 80,
+    "merchantReliabilityScore": 97,
+    "tags": [
+      "book",
+      "coding",
+      "architecture",
+      "distributed-systems",
+      "backend",
+      "engineering"
+    ],
+    "targetAudience": [
+      "Software engineers",
+      "Tech leads",
+      "Computer science students"
+    ],
+    "useCases": [
+      "System design prep",
+      "Architectural reference",
+      "Self-study"
+    ]
+  },
+  {
+    "id": "prod-book-02",
+    "name": "The Product Growth Flywheel: Agentic AI Edition",
+    "category": "Books & Media",
+    "subcategory": "Business & Growth",
+    "merchantId": "m-stellarbooks",
+    "merchantName": "Stellar Press & Media",
+    "price": 799,
+    "originalPrice": 1299,
+    "discountPercentage": 38,
+    "rating": 4.8,
+    "reviewCount": 1890,
+    "brand": "Stellar Tech Press",
+    "features": [
+      "Modern Product Led Growth Frameworks",
+      "AI Agent Commerce Strategies",
+      "Fintech Unit Economics & Retention",
+      "Real Case Studies from Hyper-growth Startups"
+    ],
+    "description": "Actionable playbook on building high-conversion recommendation funnels and self-optimizing growth engines.",
+    "imageUrl": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 92,
+    "recencyScore": 98,
+    "qualityScore": 97,
+    "offerScore": 90,
+    "merchantReliabilityScore": 97,
+    "tags": [
+      "book",
+      "growth",
+      "product-management",
+      "ai-commerce",
+      "fintech",
+      "business"
+    ],
+    "targetAudience": [
+      "Product Managers",
+      "Founders",
+      "Growth Marketers"
+    ],
+    "useCases": [
+      "Product strategy",
+      "Startup execution",
+      "Growth hacking"
+    ]
+  },
+  {
+    "id": "prod-beauty-01",
+    "name": "PrecisionPro Titanium Beard & Hair Trimmer Kit",
+    "category": "Beauty & Grooming",
+    "subcategory": "Beard Trimmers",
+    "merchantId": "m-pureglow",
+    "merchantName": "PureGlow Organics & Grooming",
+    "price": 2499,
+    "originalPrice": 3999,
+    "discountPercentage": 37,
+    "rating": 4.6,
+    "reviewCount": 2100,
+    "brand": "PureGlow",
+    "features": [
+      "Self-Sharpening Titanium Blades",
+      "40 Length Settings (0.5mm - 20mm)",
+      "120min Li-ion Runtime",
+      "100% Waterproof Washable Head",
+      "LED Battery Percentage Indicator"
+    ],
+    "description": "Ergonomic high-torque precision grooming tool for clean fades, beard styling, and stubble detailing.",
+    "imageUrl": "https://images.unsplash.com/photo-1621607512214-68297480165e?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 87,
+    "recencyScore": 86,
+    "qualityScore": 89,
+    "offerScore": 88,
+    "merchantReliabilityScore": 86,
+    "tags": [
+      "trimmer",
+      "grooming",
+      "beard",
+      "waterproof",
+      "haircut",
+      "mens-care"
+    ],
+    "targetAudience": [
+      "Men",
+      "Travelers",
+      "Styling enthusiasts"
+    ],
+    "useCases": [
+      "Beard trimming",
+      "Hair detailing",
+      "Body grooming"
+    ]
+  },
+  {
+    "id": "prod-acc-01",
+    "name": "Zenith RFID Blocking Minimalist MagSafe Wallet",
+    "category": "Accessories",
+    "subcategory": "Wallets",
+    "merchantId": "m-zenithcraft",
+    "merchantName": "Zenith Handcrafted Leather & EDC",
+    "price": 1499,
+    "originalPrice": 2499,
+    "discountPercentage": 40,
+    "rating": 4.8,
+    "reviewCount": 1720,
+    "brand": "ZenithCraft",
+    "features": [
+      "Full Grain Vegetable-Tanned Top Leather",
+      "RFID/NFC Data Shielding Layer",
+      "Integrated Pop-Up Card Quick Dispenser",
+      "Strong N52 MagSafe Alignment Ring",
+      "Elastic Cash Band"
+    ],
+    "description": "Sleek pocket-saving cardholder crafted by master artisans in Kolkata with instant push-to-eject mechanism.",
+    "imageUrl": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 90,
+    "recencyScore": 89,
+    "qualityScore": 97,
+    "offerScore": 91,
+    "merchantReliabilityScore": 90,
+    "tags": [
+      "wallet",
+      "rfid",
+      "leather",
+      "magsafe",
+      "cardholder",
+      "minimalist",
+      "handcrafted"
+    ],
+    "targetAudience": [
+      "Minimalists",
+      "Everyday carry enthusiasts"
+    ],
+    "useCases": [
+      "Card holding",
+      "NFC tap protection",
+      "MagSafe phone mount"
+    ]
+  },
+  {
+    "id": "prod-fash-01",
+    "name": "UrbanShield All-Weather Packable Windbreaker",
+    "category": "Fashion & Apparel",
+    "subcategory": "Jackets",
+    "merchantId": "m-urbanfit",
+    "merchantName": "UrbanFit Activewear",
+    "price": 2799,
+    "originalPrice": 4299,
+    "discountPercentage": 34,
+    "rating": 4.5,
+    "reviewCount": 1340,
+    "brand": "UrbanFit",
+    "features": [
+      "Ripstop Water-Repellent DWR Finish",
+      "Packs into its Own Internal Pocket",
+      "Underarm Breathability Vents",
+      "YKK Aquaguard Zippers",
+      "Adjustable Storm Hood"
+    ],
+    "description": "Ultralight travel jacket protecting against sudden downpours and mountain chill without adding luggage bulk.",
+    "imageUrl": "https://images.unsplash.com/photo-1544441893-675973e31985?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 85,
+    "recencyScore": 88,
+    "qualityScore": 88,
+    "offerScore": 85,
+    "merchantReliabilityScore": 84,
+    "tags": [
+      "jacket",
+      "windbreaker",
+      "waterproof",
+      "travel",
+      "fashion",
+      "lightweight"
+    ],
+    "targetAudience": [
+      "Outdoor lovers",
+      "Travelers",
+      "Cyclists"
+    ],
+    "useCases": [
+      "Monsoon commute",
+      "Morning cycling",
+      "Hiking wind protection"
+    ]
+  },
+  {
+    "id": "prod-gen-29",
+    "name": "UltraClear 27-inch 4K IPS Ergonomic Monitor",
+    "category": "Electronics",
+    "subcategory": "Monitors",
+    "merchantId": "m-horizon",
+    "merchantName": "Horizon Gaming Gears",
+    "price": 27550,
+    "originalPrice": 35150,
+    "discountPercentage": 22,
+    "rating": 4.3,
+    "reviewCount": 3031,
+    "brand": "VisionPro",
+    "features": [
+      "4K UHD 3840x2160",
+      "USB-C 90W PD Video Dock",
+      "100% sRGB Color Accuracy",
+      "Pivot & Height Adjust Stand"
+    ],
+    "description": "High performance monitors by Horizon Gaming Gears, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 78,
+    "qualityScore": 97,
+    "offerScore": 87,
+    "merchantReliabilityScore": 89,
+    "tags": [
+      "monitor",
+      "4k",
+      "ips",
+      "coding",
+      "hdr",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-30",
+    "name": "AcousticBeam Spatial Dolby Soundbar",
+    "category": "Electronics",
+    "subcategory": "Audio",
+    "merchantId": "m-pureglow",
+    "merchantName": "PureGlow Organics & Grooming",
+    "price": 10000,
+    "originalPrice": 15000,
+    "discountPercentage": 33,
+    "rating": 4.4,
+    "reviewCount": 3120,
+    "brand": "SoundCraft",
+    "features": [
+      "Dolby Atmos 3.1.2 Virtual",
+      "Wireless Subwoofer 150W",
+      "eARC HDMI 2.1",
+      "Optical & Bluetooth 5.3"
+    ],
+    "description": "High performance audio by PureGlow Organics & Grooming, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 89,
+    "qualityScore": 90,
+    "offerScore": 98,
+    "merchantReliabilityScore": 92,
+    "tags": [
+      "soundbar",
+      "dolby",
+      "audio",
+      "tv",
+      "bass",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-31",
+    "name": "PulseMax Pro GPS Smartwatch",
+    "category": "Electronics",
+    "subcategory": "Wearables",
+    "merchantId": "m-urbanfit",
+    "merchantName": "UrbanFit Activewear",
+    "price": 5500,
+    "originalPrice": 9000,
+    "discountPercentage": 39,
+    "rating": 4.5,
+    "reviewCount": 3209,
+    "brand": "Velocity",
+    "features": [
+      "1.43-inch AMOLED Display",
+      "Dual-Band Multi-Satellite GPS",
+      "SpO2 & HRV Stress Tracker",
+      "14-Day Battery"
+    ],
+    "description": "High performance wearables by UrbanFit Activewear, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 66,
+    "qualityScore": 83,
+    "offerScore": 98,
+    "merchantReliabilityScore": 95,
+    "tags": [
+      "smartwatch",
+      "fitness",
+      "gps",
+      "heart-rate",
+      "amoled",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-32",
+    "name": "QuantumX 5G Fast-Charging Smartphone",
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "merchantId": "m-nexusflow",
+    "merchantName": "NexusFlow IoT & Gadgets",
+    "price": 28500,
+    "originalPrice": 34200,
+    "discountPercentage": 17,
+    "rating": 4.6,
+    "reviewCount": 3298,
+    "brand": "ByteTech",
+    "features": [
+      "Dimensity 8200 Ultra Processor",
+      "120W HyperCharge (0-100 in 19m)",
+      "50MP OIS Sony Sensor",
+      "144Hz AMOLED Display"
+    ],
+    "description": "High performance smartphones by NexusFlow IoT & Gadgets, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 77,
+    "qualityScore": 96,
+    "offerScore": 82,
+    "merchantReliabilityScore": 82,
+    "tags": [
+      "smartphone",
+      "5g",
+      "fast-charging",
+      "camera",
+      "oled",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-33",
+    "name": "StudioPro Open-Back Reference Headphones",
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "merchantId": "m-bytetech",
+    "merchantName": "ByteTech Computing",
+    "price": 7000,
+    "originalPrice": 10000,
+    "discountPercentage": 30,
+    "rating": 4.7,
+    "reviewCount": 3387,
+    "brand": "SoundCraft",
+    "features": [
+      "53mm Neodymium Drivers",
+      "Open-Back Spatial Soundstage",
+      "Velour Breathable Pads",
+      "Oxygen-Free Copper Cable"
+    ],
+    "description": "High performance headphones by ByteTech Computing, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 88,
+    "qualityScore": 89,
+    "offerScore": 95,
+    "merchantReliabilityScore": 85,
+    "tags": [
+      "headphones",
+      "open-back",
+      "reference",
+      "mixing",
+      "hifi",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-34",
+    "name": "TravelPod Active Noise Cancelling Earphones",
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "merchantId": "m-aerotravel",
+    "merchantName": "AeroTravel Expeditions",
+    "price": 4800,
+    "originalPrice": 7000,
+    "discountPercentage": 31,
+    "rating": 4.8,
+    "reviewCount": 3476,
+    "brand": "AeroTravel",
+    "features": [
+      "Hybrid 38dB ANC",
+      "Compact Metal Charging Pill",
+      "Wind-Noise Suppression",
+      "36hr Battery"
+    ],
+    "description": "High performance headphones by AeroTravel Expeditions, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 65,
+    "qualityScore": 82,
+    "offerScore": 96,
+    "merchantReliabilityScore": 88,
+    "tags": [
+      "earbuds",
+      "anc",
+      "travel",
+      "wireless",
+      "pocket",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-35",
+    "name": "FitPulse BioTrack Activity Band",
+    "category": "Fitness & Sports",
+    "subcategory": "Smart Bands",
+    "merchantId": "m-horizon",
+    "merchantName": "Horizon Gaming Gears",
+    "price": 2350,
+    "originalPrice": 3800,
+    "discountPercentage": 38,
+    "rating": 4.9,
+    "reviewCount": 3565,
+    "brand": "Velocity",
+    "features": [
+      "Continuous Sleep Staging & REM",
+      "5ATM Swimming Waterproof",
+      "100+ Workout Modes",
+      "OLED Curved Screen"
+    ],
+    "description": "High performance smart bands by Horizon Gaming Gears, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1576243345690-4e4b79b63288?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 76,
+    "qualityScore": 95,
+    "offerScore": 98,
+    "merchantReliabilityScore": 91,
+    "tags": [
+      "fitness-band",
+      "sleep-tracker",
+      "waterproof",
+      "heart-rate",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-36",
+    "name": "IronGrip Adjustable Dumbbell Set (2.5kg - 24kg)",
+    "category": "Fitness & Sports",
+    "subcategory": "Gym Gear",
+    "merchantId": "m-pureglow",
+    "merchantName": "PureGlow Organics & Grooming",
+    "price": 12000,
+    "originalPrice": 17000,
+    "discountPercentage": 29,
+    "rating": 4.1,
+    "reviewCount": 454,
+    "brand": "Velocity",
+    "features": [
+      "Quick-Turn Dial Weight Selector",
+      "Laser-Cut Steel Plates",
+      "Space Saving Single Base Stand",
+      "Anti-Slip Knurled Handle"
+    ],
+    "description": "High performance gym gear by PureGlow Organics & Grooming, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 87,
+    "qualityScore": 88,
+    "offerScore": 94,
+    "merchantReliabilityScore": 94,
+    "tags": [
+      "dumbbells",
+      "weights",
+      "home-gym",
+      "adjustable",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-37",
+    "name": "ZenMat Eco Natural Cork Yoga Mat",
+    "category": "Fitness & Sports",
+    "subcategory": "Yoga & Mats",
+    "merchantId": "m-urbanfit",
+    "merchantName": "UrbanFit Activewear",
+    "price": 1900,
+    "originalPrice": 3000,
+    "discountPercentage": 37,
+    "rating": 4.2,
+    "reviewCount": 543,
+    "brand": "PureGlow",
+    "features": [
+      "Organic Antimicrobial Cork Surface",
+      "Natural Tree Rubber Non-Slip Base",
+      "Body Alignment Laser Guidelines",
+      "6mm High Cushioning"
+    ],
+    "description": "High performance yoga & mats by UrbanFit Activewear, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 98,
+    "qualityScore": 81,
+    "offerScore": 98,
+    "merchantReliabilityScore": 97,
+    "tags": [
+      "yoga",
+      "mat",
+      "cork",
+      "non-slip",
+      "eco-friendly",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-38",
+    "name": "SprintPro Lightweight Track Running Shoes",
+    "category": "Fitness & Sports",
+    "subcategory": "Running Shoes",
+    "merchantId": "m-nexusflow",
+    "merchantName": "NexusFlow IoT & Gadgets",
+    "price": 3800,
+    "originalPrice": 5200,
+    "discountPercentage": 27,
+    "rating": 4.3,
+    "reviewCount": 632,
+    "brand": "Velocity",
+    "features": [
+      "Micro-mesh Upper 180g",
+      "Responsive Pebax Foam",
+      "Heel Lockdown Counter",
+      "Breathable Liner"
+    ],
+    "description": "High performance running shoes by NexusFlow IoT & Gadgets, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 75,
+    "qualityScore": 94,
+    "offerScore": 92,
+    "merchantReliabilityScore": 84,
+    "tags": [
+      "running",
+      "shoes",
+      "lightweight",
+      "sprint",
+      "mesh",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-39",
+    "name": "LuminaBeam Smart Eye-Care Architectural Lamp",
+    "category": "Home & Kitchen",
+    "subcategory": "Desk Lamps",
+    "merchantId": "m-bytetech",
+    "merchantName": "ByteTech Computing",
+    "price": 3000,
+    "originalPrice": 4500,
+    "discountPercentage": 33,
+    "rating": 4.4,
+    "reviewCount": 721,
+    "brand": "Lumina",
+    "features": [
+      "Ra95 High Color Rendering Index",
+      "Auto-Dimming Ambient Sensor",
+      "Clamp Mount Flexible Arm",
+      "Stepless Color Temperature Dial"
+    ],
+    "description": "High performance desk lamps by ByteTech Computing, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1534349762230-e0cadf78f5da?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 86,
+    "qualityScore": 87,
+    "offerScore": 98,
+    "merchantReliabilityScore": 87,
+    "tags": [
+      "lamp",
+      "desk",
+      "eye-care",
+      "lighting",
+      "home-office",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-40",
+    "name": "ClassicGrind Manual Burr Coffee Grinder",
+    "category": "Home & Kitchen",
+    "subcategory": "Espresso Makers",
+    "merchantId": "m-aerotravel",
+    "merchantName": "AeroTravel Expeditions",
+    "price": 2500,
+    "originalPrice": 3500,
+    "discountPercentage": 29,
+    "rating": 4.5,
+    "reviewCount": 810,
+    "brand": "Lumina",
+    "features": [
+      "CNC Stainless Steel 38mm Conical Burrs",
+      "Dual Bearing Stability Shaft",
+      "30 Click Micro-adjust Dial",
+      "Solid Walnut Knob"
+    ],
+    "description": "High performance espresso makers by AeroTravel Expeditions, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 97,
+    "qualityScore": 80,
+    "offerScore": 94,
+    "merchantReliabilityScore": 90,
+    "tags": [
+      "coffee",
+      "grinder",
+      "burr",
+      "manual",
+      "espresso",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-41",
+    "name": "PowerSense Matter Smart Energy Monitoring Plug (Pack of 2)",
+    "category": "Home & Kitchen",
+    "subcategory": "Smart Plugs",
+    "merchantId": "m-horizon",
+    "merchantName": "Horizon Gaming Gears",
+    "price": 1500,
+    "originalPrice": 2350,
+    "discountPercentage": 36,
+    "rating": 4.6,
+    "reviewCount": 899,
+    "brand": "NexusFlow",
+    "features": [
+      "Matter & Apple HomeKit / Alexa Certified",
+      "Real-time kWh Cost Calculator",
+      "Surge Protection 16A",
+      "Automated Scheduling"
+    ],
+    "description": "High performance smart plugs by Horizon Gaming Gears, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1558002038-1055907df827?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 74,
+    "qualityScore": 93,
+    "offerScore": 98,
+    "merchantReliabilityScore": 93,
+    "tags": [
+      "smart-home",
+      "plug",
+      "energy-monitor",
+      "wifi",
+      "matter",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-42",
+    "name": "VortexSpatial 7.1 Wireless Gaming Headset",
+    "category": "Gaming",
+    "subcategory": "Headsets",
+    "merchantId": "m-pureglow",
+    "merchantName": "PureGlow Organics & Grooming",
+    "price": 5500,
+    "originalPrice": 8000,
+    "discountPercentage": 31,
+    "rating": 4.7,
+    "reviewCount": 988,
+    "brand": "Horizon",
+    "features": [
+      "50mm Titanium Drivers",
+      "Broadcast Quality Detachable Cardioid Mic",
+      "Low-Latency 2.4Ghz Dongle",
+      "Cooling Gel Memory Foam Pads"
+    ],
+    "description": "High performance headsets by PureGlow Organics & Grooming, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 85,
+    "qualityScore": 86,
+    "offerScore": 96,
+    "merchantReliabilityScore": 96,
+    "tags": [
+      "gaming",
+      "headset",
+      "spatial-audio",
+      "mic",
+      "wireless",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-43",
+    "name": "ErgoThrone Pro Lumbar Gaming Chair",
+    "category": "Gaming",
+    "subcategory": "Chairs",
+    "merchantId": "m-urbanfit",
+    "merchantName": "UrbanFit Activewear",
+    "price": 15000,
+    "originalPrice": 22000,
+    "discountPercentage": 32,
+    "rating": 4.8,
+    "reviewCount": 1077,
+    "brand": "Horizon",
+    "features": [
+      "Adaptive Dynamic Lumbar Support",
+      "4D Armrests with Metal Mechanism",
+      "Breathable CoolMesh Fabric",
+      "Heavy Duty Class 4 Gas Lift"
+    ],
+    "description": "High performance chairs by UrbanFit Activewear, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 96,
+    "qualityScore": 99,
+    "offerScore": 97,
+    "merchantReliabilityScore": 83,
+    "tags": [
+      "chair",
+      "ergonomic",
+      "lumbar",
+      "gaming",
+      "office",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-44",
+    "name": "VoyagerPro 45L Waterproof Duffel Weekender",
+    "category": "Travel & Luggage",
+    "subcategory": "Duffel Bags",
+    "merchantId": "m-nexusflow",
+    "merchantName": "NexusFlow IoT & Gadgets",
+    "price": 2850,
+    "originalPrice": 4250,
+    "discountPercentage": 33,
+    "rating": 4.9,
+    "reviewCount": 1166,
+    "brand": "AeroTravel",
+    "features": [
+      "TPU Coated Tarpaulin Construction",
+      "Hideaway Backpack Straps",
+      "Ventilated Shoe Pocket",
+      "Heavy Duty YKK Water-Resistant Zips"
+    ],
+    "description": "High performance duffel bags by NexusFlow IoT & Gadgets, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 73,
+    "qualityScore": 92,
+    "offerScore": 98,
+    "merchantReliabilityScore": 86,
+    "tags": [
+      "duffel",
+      "travel",
+      "waterproof",
+      "weekender",
+      "gym",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-45",
+    "name": "CloudForm Ergonomic Memory Foam Travel Pillow",
+    "category": "Travel & Luggage",
+    "subcategory": "Neck Pillows",
+    "merchantId": "m-bytetech",
+    "merchantName": "ByteTech Computing",
+    "price": 1300,
+    "originalPrice": 2000,
+    "discountPercentage": 35,
+    "rating": 4.1,
+    "reviewCount": 1255,
+    "brand": "AeroTravel",
+    "features": [
+      "360° Chin & Neck Support Core",
+      "Cooling Silk Washable Cover",
+      "Rolls into 1/3 Size Travel Pouch",
+      "Earphone Cutout Design"
+    ],
+    "description": "High performance neck pillows by ByteTech Computing, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 84,
+    "qualityScore": 85,
+    "offerScore": 98,
+    "merchantReliabilityScore": 89,
+    "tags": [
+      "pillow",
+      "travel",
+      "memory-foam",
+      "flight",
+      "comfort",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-46",
+    "name": "ZenDesk Modular Bamboo Tech Organizer",
+    "category": "Education & Study",
+    "subcategory": "Desk Organizers",
+    "merchantId": "m-aerotravel",
+    "merchantName": "AeroTravel Expeditions",
+    "price": 1500,
+    "originalPrice": 2300,
+    "discountPercentage": 35,
+    "rating": 4.2,
+    "reviewCount": 1344,
+    "brand": "ZenithCraft",
+    "features": [
+      "Sustainable Solid Bamboo Construction",
+      "Integrated Phone & Tablet Charging Dock",
+      "Magnetic Hidden Cable Channels",
+      "Felt-Lined Stationery Trays"
+    ],
+    "description": "High performance desk organizers by AeroTravel Expeditions, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 95,
+    "qualityScore": 98,
+    "offerScore": 98,
+    "merchantReliabilityScore": 92,
+    "tags": [
+      "organizer",
+      "desk",
+      "bamboo",
+      "workspace",
+      "study",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-47",
+    "name": "PrecisionDraw Active Palm-Rejection Stylus",
+    "category": "Education & Study",
+    "subcategory": "Stylus Pens",
+    "merchantId": "m-horizon",
+    "merchantName": "Horizon Gaming Gears",
+    "price": 1900,
+    "originalPrice": 2850,
+    "discountPercentage": 33,
+    "rating": 4.3,
+    "reviewCount": 1433,
+    "brand": "EduSpark",
+    "features": [
+      "Tilt-Sensitivity for Shading",
+      "Zero Lag 1.2mm POM Nib",
+      "Magnetic Wireless Snap Charging",
+      "10hr Continuous Writing"
+    ],
+    "description": "High performance stylus pens by Horizon Gaming Gears, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1585336261026-77884d5df68b?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 72,
+    "qualityScore": 91,
+    "offerScore": 98,
+    "merchantReliabilityScore": 95,
+    "tags": [
+      "stylus",
+      "tablet",
+      "drawing",
+      "notes",
+      "pencil",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-48",
+    "name": "HydraGlow Vitamin C + Hyaluronic Acid Serum Kit",
+    "category": "Beauty & Grooming",
+    "subcategory": "Skincare",
+    "merchantId": "m-pureglow",
+    "merchantName": "PureGlow Organics & Grooming",
+    "price": 1300,
+    "originalPrice": 2000,
+    "discountPercentage": 35,
+    "rating": 4.4,
+    "reviewCount": 1522,
+    "brand": "PureGlow",
+    "features": [
+      "15% Stabilized L-Ascorbic Acid",
+      "Triple Molecular Weight Hyaluronic Acid",
+      "Dermatologically Tested",
+      "Cruelty-Free & Vegan"
+    ],
+    "description": "High performance skincare by PureGlow Organics & Grooming, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 83,
+    "qualityScore": 84,
+    "offerScore": 98,
+    "merchantReliabilityScore": 82,
+    "tags": [
+      "skincare",
+      "serum",
+      "vitamin-c",
+      "organic",
+      "glowing",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-49",
+    "name": "SonicClean Pro Magnetic Sonic Toothbrush",
+    "category": "Beauty & Grooming",
+    "subcategory": "Electric Toothbrushes",
+    "merchantId": "m-urbanfit",
+    "merchantName": "UrbanFit Activewear",
+    "price": 2200,
+    "originalPrice": 3300,
+    "discountPercentage": 33,
+    "rating": 4.5,
+    "reviewCount": 1611,
+    "brand": "PureGlow",
+    "features": [
+      "40,000 Vibrations Per Minute Motor",
+      "DuPont Diamond Bristles (3 Heads Included)",
+      "Smart 2-Minute Quad Pacer Timer",
+      "60-Day Battery on Single Charge"
+    ],
+    "description": "High performance electric toothbrushes by UrbanFit Activewear, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1559591937-e1032d699564?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 94,
+    "qualityScore": 97,
+    "offerScore": 98,
+    "merchantReliabilityScore": 85,
+    "tags": [
+      "toothbrush",
+      "sonic",
+      "dental",
+      "rechargeable",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-50",
+    "name": "Universal Principles of UI/UX & Interaction Design",
+    "category": "Books & Media",
+    "subcategory": "Design & Architecture",
+    "merchantId": "m-nexusflow",
+    "merchantName": "NexusFlow IoT & Gadgets",
+    "price": 850,
+    "originalPrice": 1350,
+    "discountPercentage": 37,
+    "rating": 4.6,
+    "reviewCount": 1700,
+    "brand": "Stellar Tech Press",
+    "features": [
+      "100 Key Usability Laws Illustrated",
+      "Cognitive Load Reduction Case Studies",
+      "Full Color Visual Layout Examples",
+      "Checklist for Product Audits"
+    ],
+    "description": "High performance design & architecture by NexusFlow IoT & Gadgets, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 71,
+    "qualityScore": 90,
+    "offerScore": 98,
+    "merchantReliabilityScore": 88,
+    "tags": [
+      "book",
+      "design",
+      "ui-ux",
+      "product",
+      "psychology",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-51",
+    "name": "Mastering Full-Stack TypeScript & Cloud Microservices",
+    "category": "Books & Media",
+    "subcategory": "Tech & Coding",
+    "merchantId": "m-bytetech",
+    "merchantName": "ByteTech Computing",
+    "price": 1200,
+    "originalPrice": 1800,
+    "discountPercentage": 33,
+    "rating": 4.7,
+    "reviewCount": 1789,
+    "brand": "Stellar Tech Press",
+    "features": [
+      "Event-Driven Architecture with Kafka",
+      "Zero-Downtime Deployment Blueprints",
+      "End-to-End Type Safety Patterns",
+      "Production Observability Guide"
+    ],
+    "description": "High performance tech & coding by ByteTech Computing, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 82,
+    "qualityScore": 83,
+    "offerScore": 98,
+    "merchantReliabilityScore": 91,
+    "tags": [
+      "book",
+      "typescript",
+      "microservices",
+      "cloud",
+      "backend",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-52",
+    "name": "ThunderDock 12-in-1 40Gbps Dual 4K Hub",
+    "category": "Accessories",
+    "subcategory": "Cables & Docks",
+    "merchantId": "m-aerotravel",
+    "merchantName": "AeroTravel Expeditions",
+    "price": 6000,
+    "originalPrice": 9000,
+    "discountPercentage": 33,
+    "rating": 4.8,
+    "reviewCount": 1878,
+    "brand": "ByteTech",
+    "features": [
+      "40Gbps Thunderbolt 4 Controller",
+      "Dual 4K@60Hz HDMI & DisplayPort",
+      "SD / MicroSD UHS-II Card Reader",
+      "100W Pass-through Charging"
+    ],
+    "description": "High performance cables & docks by AeroTravel Expeditions, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 93,
+    "qualityScore": 96,
+    "offerScore": 98,
+    "merchantReliabilityScore": 94,
+    "tags": [
+      "dock",
+      "usb-c",
+      "thunderbolt",
+      "hdmi",
+      "desk",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-53",
+    "name": "ArmorKevlar MagSafe Shockproof Phone Case",
+    "category": "Accessories",
+    "subcategory": "Cases",
+    "merchantId": "m-horizon",
+    "merchantName": "Horizon Gaming Gears",
+    "price": 1250,
+    "originalPrice": 1900,
+    "discountPercentage": 34,
+    "rating": 4.9,
+    "reviewCount": 1967,
+    "brand": "NexusFlow",
+    "features": [
+      "Real 1500D Aramid Fiber Weave",
+      "10ft Military Drop Certified",
+      "Ultra-Slim 0.9mm Profile",
+      "Reinforced Aluminum Camera Ring"
+    ],
+    "description": "High performance cases by Horizon Gaming Gears, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 70,
+    "qualityScore": 89,
+    "offerScore": 98,
+    "merchantReliabilityScore": 97,
+    "tags": [
+      "case",
+      "phone",
+      "magsafe",
+      "kevlar",
+      "protection",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-54",
+    "name": "UltraClear 27-inch 4K IPS Ergonomic Monitor (Gen 2 / Matte Black)",
+    "category": "Electronics",
+    "subcategory": "Monitors",
+    "merchantId": "m-eduspark",
+    "merchantName": "EduSpark Digital Academy",
+    "price": 29850,
+    "originalPrice": 38100,
+    "discountPercentage": 22,
+    "rating": 4.1,
+    "reviewCount": 2056,
+    "brand": "VisionPro",
+    "features": [
+      "4K UHD 3840x2160",
+      "USB-C 90W PD Video Dock",
+      "100% sRGB Color Accuracy",
+      "Pivot & Height Adjust Stand"
+    ],
+    "description": "High performance monitors by EduSpark Digital Academy, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 81,
+    "qualityScore": 82,
+    "offerScore": 87,
+    "merchantReliabilityScore": 84,
+    "tags": [
+      "monitor",
+      "4k",
+      "ips",
+      "coding",
+      "hdr",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-55",
+    "name": "AcousticBeam Spatial Dolby Soundbar (Gen 2 / Matte Black)",
+    "category": "Electronics",
+    "subcategory": "Audio",
+    "merchantId": "m-stellarbooks",
+    "merchantName": "Stellar Press & Media",
+    "price": 10800,
+    "originalPrice": 16200,
+    "discountPercentage": 33,
+    "rating": 4.2,
+    "reviewCount": 2145,
+    "brand": "SoundCraft",
+    "features": [
+      "Dolby Atmos 3.1.2 Virtual",
+      "Wireless Subwoofer 150W",
+      "eARC HDMI 2.1",
+      "Optical & Bluetooth 5.3"
+    ],
+    "description": "High performance audio by Stellar Press & Media, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 92,
+    "qualityScore": 95,
+    "offerScore": 98,
+    "merchantReliabilityScore": 87,
+    "tags": [
+      "soundbar",
+      "dolby",
+      "audio",
+      "tv",
+      "bass",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-56",
+    "name": "PulseMax Pro GPS Smartwatch (Gen 2 / Matte Black)",
+    "category": "Electronics",
+    "subcategory": "Wearables",
+    "merchantId": "m-zenithcraft",
+    "merchantName": "Zenith Handcrafted Leather & EDC",
+    "price": 5950,
+    "originalPrice": 9700,
+    "discountPercentage": 39,
+    "rating": 4.3,
+    "reviewCount": 2234,
+    "brand": "Velocity",
+    "features": [
+      "1.43-inch AMOLED Display",
+      "Dual-Band Multi-Satellite GPS",
+      "SpO2 & HRV Stress Tracker",
+      "14-Day Battery"
+    ],
+    "description": "High performance wearables by Zenith Handcrafted Leather & EDC, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 69,
+    "qualityScore": 88,
+    "offerScore": 98,
+    "merchantReliabilityScore": 90,
+    "tags": [
+      "smartwatch",
+      "fitness",
+      "gps",
+      "heart-rate",
+      "amoled",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-57",
+    "name": "QuantumX 5G Fast-Charging Smartphone (Gen 2 / Matte Black)",
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "merchantId": "m-soundcraft",
+    "merchantName": "SoundCraft Audio Labs",
+    "price": 30900,
+    "originalPrice": 37100,
+    "discountPercentage": 17,
+    "rating": 4.4,
+    "reviewCount": 2323,
+    "brand": "ByteTech",
+    "features": [
+      "Dimensity 8200 Ultra Processor",
+      "120W HyperCharge (0-100 in 19m)",
+      "50MP OIS Sony Sensor",
+      "144Hz AMOLED Display"
+    ],
+    "description": "High performance smartphones by SoundCraft Audio Labs, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 80,
+    "qualityScore": 81,
+    "offerScore": 82,
+    "merchantReliabilityScore": 93,
+    "tags": [
+      "smartphone",
+      "5g",
+      "fast-charging",
+      "camera",
+      "oled",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-58",
+    "name": "StudioPro Open-Back Reference Headphones (Gen 2 / Matte Black)",
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "merchantId": "m-velocity",
+    "merchantName": "Velocity Sports & Athletics",
+    "price": 7550,
+    "originalPrice": 10800,
+    "discountPercentage": 30,
+    "rating": 4.5,
+    "reviewCount": 2412,
+    "brand": "SoundCraft",
+    "features": [
+      "53mm Neodymium Drivers",
+      "Open-Back Spatial Soundstage",
+      "Velour Breathable Pads",
+      "Oxygen-Free Copper Cable"
+    ],
+    "description": "High performance headphones by Velocity Sports & Athletics, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 91,
+    "qualityScore": 94,
+    "offerScore": 95,
+    "merchantReliabilityScore": 96,
+    "tags": [
+      "headphones",
+      "open-back",
+      "reference",
+      "mixing",
+      "hifi",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-59",
+    "name": "TravelPod Active Noise Cancelling Earphones (Gen 2 / Matte Black)",
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "merchantId": "m-lumina",
+    "merchantName": "Lumina Living & Kitchen",
+    "price": 5200,
+    "originalPrice": 7550,
+    "discountPercentage": 31,
+    "rating": 4.6,
+    "reviewCount": 2501,
+    "brand": "AeroTravel",
+    "features": [
+      "Hybrid 38dB ANC",
+      "Compact Metal Charging Pill",
+      "Wind-Noise Suppression",
+      "36hr Battery"
+    ],
+    "description": "High performance headphones by Lumina Living & Kitchen, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 68,
+    "qualityScore": 87,
+    "offerScore": 96,
+    "merchantReliabilityScore": 83,
+    "tags": [
+      "earbuds",
+      "anc",
+      "travel",
+      "wireless",
+      "pocket",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-60",
+    "name": "FitPulse BioTrack Activity Band (Gen 2 / Matte Black)",
+    "category": "Fitness & Sports",
+    "subcategory": "Smart Bands",
+    "merchantId": "m-eduspark",
+    "merchantName": "EduSpark Digital Academy",
+    "price": 2550,
+    "originalPrice": 4100,
+    "discountPercentage": 38,
+    "rating": 4.7,
+    "reviewCount": 2590,
+    "brand": "Velocity",
+    "features": [
+      "Continuous Sleep Staging & REM",
+      "5ATM Swimming Waterproof",
+      "100+ Workout Modes",
+      "OLED Curved Screen"
+    ],
+    "description": "High performance smart bands by EduSpark Digital Academy, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1576243345690-4e4b79b63288?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 79,
+    "qualityScore": 80,
+    "offerScore": 98,
+    "merchantReliabilityScore": 86,
+    "tags": [
+      "fitness-band",
+      "sleep-tracker",
+      "waterproof",
+      "heart-rate",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-61",
+    "name": "IronGrip Adjustable Dumbbell Set (2.5kg - 24kg) (Gen 2 / Matte Black)",
+    "category": "Fitness & Sports",
+    "subcategory": "Gym Gear",
+    "merchantId": "m-stellarbooks",
+    "merchantName": "Stellar Press & Media",
+    "price": 12950,
+    "originalPrice": 18350,
+    "discountPercentage": 29,
+    "rating": 4.8,
+    "reviewCount": 2679,
+    "brand": "Velocity",
+    "features": [
+      "Quick-Turn Dial Weight Selector",
+      "Laser-Cut Steel Plates",
+      "Space Saving Single Base Stand",
+      "Anti-Slip Knurled Handle"
+    ],
+    "description": "High performance gym gear by Stellar Press & Media, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 90,
+    "qualityScore": 93,
+    "offerScore": 94,
+    "merchantReliabilityScore": 89,
+    "tags": [
+      "dumbbells",
+      "weights",
+      "home-gym",
+      "adjustable",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-62",
+    "name": "ZenMat Eco Natural Cork Yoga Mat (Gen 2 / Matte Black)",
+    "category": "Fitness & Sports",
+    "subcategory": "Yoga & Mats",
+    "merchantId": "m-zenithcraft",
+    "merchantName": "Zenith Handcrafted Leather & EDC",
+    "price": 2050,
+    "originalPrice": 3250,
+    "discountPercentage": 37,
+    "rating": 4.9,
+    "reviewCount": 2768,
+    "brand": "PureGlow",
+    "features": [
+      "Organic Antimicrobial Cork Surface",
+      "Natural Tree Rubber Non-Slip Base",
+      "Body Alignment Laser Guidelines",
+      "6mm High Cushioning"
+    ],
+    "description": "High performance yoga & mats by Zenith Handcrafted Leather & EDC, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 67,
+    "qualityScore": 86,
+    "offerScore": 98,
+    "merchantReliabilityScore": 92,
+    "tags": [
+      "yoga",
+      "mat",
+      "cork",
+      "non-slip",
+      "eco-friendly",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-63",
+    "name": "SprintPro Lightweight Track Running Shoes (Gen 2 / Matte Black)",
+    "category": "Fitness & Sports",
+    "subcategory": "Running Shoes",
+    "merchantId": "m-soundcraft",
+    "merchantName": "SoundCraft Audio Labs",
+    "price": 4100,
+    "originalPrice": 5650,
+    "discountPercentage": 27,
+    "rating": 4.1,
+    "reviewCount": 2857,
+    "brand": "Velocity",
+    "features": [
+      "Micro-mesh Upper 180g",
+      "Responsive Pebax Foam",
+      "Heel Lockdown Counter",
+      "Breathable Liner"
+    ],
+    "description": "High performance running shoes by SoundCraft Audio Labs, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 78,
+    "qualityScore": 99,
+    "offerScore": 92,
+    "merchantReliabilityScore": 95,
+    "tags": [
+      "running",
+      "shoes",
+      "lightweight",
+      "sprint",
+      "mesh",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-64",
+    "name": "LuminaBeam Smart Eye-Care Architectural Lamp (Gen 2 / Matte Black)",
+    "category": "Home & Kitchen",
+    "subcategory": "Desk Lamps",
+    "merchantId": "m-velocity",
+    "merchantName": "Velocity Sports & Athletics",
+    "price": 3250,
+    "originalPrice": 4850,
+    "discountPercentage": 33,
+    "rating": 4.2,
+    "reviewCount": 2946,
+    "brand": "Lumina",
+    "features": [
+      "Ra95 High Color Rendering Index",
+      "Auto-Dimming Ambient Sensor",
+      "Clamp Mount Flexible Arm",
+      "Stepless Color Temperature Dial"
+    ],
+    "description": "High performance desk lamps by Velocity Sports & Athletics, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1534349762230-e0cadf78f5da?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 89,
+    "qualityScore": 92,
+    "offerScore": 98,
+    "merchantReliabilityScore": 82,
+    "tags": [
+      "lamp",
+      "desk",
+      "eye-care",
+      "lighting",
+      "home-office",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-65",
+    "name": "ClassicGrind Manual Burr Coffee Grinder (Gen 2 / Matte Black)",
+    "category": "Home & Kitchen",
+    "subcategory": "Espresso Makers",
+    "merchantId": "m-lumina",
+    "merchantName": "Lumina Living & Kitchen",
+    "price": 2700,
+    "originalPrice": 3800,
+    "discountPercentage": 29,
+    "rating": 4.3,
+    "reviewCount": 3035,
+    "brand": "Lumina",
+    "features": [
+      "CNC Stainless Steel 38mm Conical Burrs",
+      "Dual Bearing Stability Shaft",
+      "30 Click Micro-adjust Dial",
+      "Solid Walnut Knob"
+    ],
+    "description": "High performance espresso makers by Lumina Living & Kitchen, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 66,
+    "qualityScore": 85,
+    "offerScore": 94,
+    "merchantReliabilityScore": 85,
+    "tags": [
+      "coffee",
+      "grinder",
+      "burr",
+      "manual",
+      "espresso",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-66",
+    "name": "PowerSense Matter Smart Energy Monitoring Plug (Pack of 2) (Gen 2 / Matte Black)",
+    "category": "Home & Kitchen",
+    "subcategory": "Smart Plugs",
+    "merchantId": "m-eduspark",
+    "merchantName": "EduSpark Digital Academy",
+    "price": 1650,
+    "originalPrice": 2550,
+    "discountPercentage": 35,
+    "rating": 4.4,
+    "reviewCount": 3124,
+    "brand": "NexusFlow",
+    "features": [
+      "Matter & Apple HomeKit / Alexa Certified",
+      "Real-time kWh Cost Calculator",
+      "Surge Protection 16A",
+      "Automated Scheduling"
+    ],
+    "description": "High performance smart plugs by EduSpark Digital Academy, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1558002038-1055907df827?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 77,
+    "qualityScore": 98,
+    "offerScore": 98,
+    "merchantReliabilityScore": 88,
+    "tags": [
+      "smart-home",
+      "plug",
+      "energy-monitor",
+      "wifi",
+      "matter",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-67",
+    "name": "VortexSpatial 7.1 Wireless Gaming Headset (Gen 2 / Matte Black)",
+    "category": "Gaming",
+    "subcategory": "Headsets",
+    "merchantId": "m-stellarbooks",
+    "merchantName": "Stellar Press & Media",
+    "price": 5950,
+    "originalPrice": 8650,
+    "discountPercentage": 31,
+    "rating": 4.5,
+    "reviewCount": 3213,
+    "brand": "Horizon",
+    "features": [
+      "50mm Titanium Drivers",
+      "Broadcast Quality Detachable Cardioid Mic",
+      "Low-Latency 2.4Ghz Dongle",
+      "Cooling Gel Memory Foam Pads"
+    ],
+    "description": "High performance headsets by Stellar Press & Media, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 88,
+    "qualityScore": 91,
+    "offerScore": 96,
+    "merchantReliabilityScore": 91,
+    "tags": [
+      "gaming",
+      "headset",
+      "spatial-audio",
+      "mic",
+      "wireless",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-68",
+    "name": "ErgoThrone Pro Lumbar Gaming Chair (Gen 2 / Matte Black)",
+    "category": "Gaming",
+    "subcategory": "Chairs",
+    "merchantId": "m-zenithcraft",
+    "merchantName": "Zenith Handcrafted Leather & EDC",
+    "price": 16200,
+    "originalPrice": 23750,
+    "discountPercentage": 32,
+    "rating": 4.6,
+    "reviewCount": 3302,
+    "brand": "Horizon",
+    "features": [
+      "Adaptive Dynamic Lumbar Support",
+      "4D Armrests with Metal Mechanism",
+      "Breathable CoolMesh Fabric",
+      "Heavy Duty Class 4 Gas Lift"
+    ],
+    "description": "High performance chairs by Zenith Handcrafted Leather & EDC, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 65,
+    "qualityScore": 84,
+    "offerScore": 97,
+    "merchantReliabilityScore": 94,
+    "tags": [
+      "chair",
+      "ergonomic",
+      "lumbar",
+      "gaming",
+      "office",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-69",
+    "name": "VoyagerPro 45L Waterproof Duffel Weekender (Gen 2 / Matte Black)",
+    "category": "Travel & Luggage",
+    "subcategory": "Duffel Bags",
+    "merchantId": "m-soundcraft",
+    "merchantName": "SoundCraft Audio Labs",
+    "price": 3100,
+    "originalPrice": 4650,
+    "discountPercentage": 33,
+    "rating": 4.7,
+    "reviewCount": 3391,
+    "brand": "AeroTravel",
+    "features": [
+      "TPU Coated Tarpaulin Construction",
+      "Hideaway Backpack Straps",
+      "Ventilated Shoe Pocket",
+      "Heavy Duty YKK Water-Resistant Zips"
+    ],
+    "description": "High performance duffel bags by SoundCraft Audio Labs, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 76,
+    "qualityScore": 97,
+    "offerScore": 98,
+    "merchantReliabilityScore": 97,
+    "tags": [
+      "duffel",
+      "travel",
+      "waterproof",
+      "weekender",
+      "gym",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-70",
+    "name": "CloudForm Ergonomic Memory Foam Travel Pillow (Gen 2 / Matte Black)",
+    "category": "Travel & Luggage",
+    "subcategory": "Neck Pillows",
+    "merchantId": "m-velocity",
+    "merchantName": "Velocity Sports & Athletics",
+    "price": 1400,
+    "originalPrice": 2150,
+    "discountPercentage": 35,
+    "rating": 4.8,
+    "reviewCount": 3480,
+    "brand": "AeroTravel",
+    "features": [
+      "360° Chin & Neck Support Core",
+      "Cooling Silk Washable Cover",
+      "Rolls into 1/3 Size Travel Pouch",
+      "Earphone Cutout Design"
+    ],
+    "description": "High performance neck pillows by Velocity Sports & Athletics, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 87,
+    "qualityScore": 90,
+    "offerScore": 98,
+    "merchantReliabilityScore": 84,
+    "tags": [
+      "pillow",
+      "travel",
+      "memory-foam",
+      "flight",
+      "comfort",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-71",
+    "name": "ZenDesk Modular Bamboo Tech Organizer (Gen 2 / Matte Black)",
+    "category": "Education & Study",
+    "subcategory": "Desk Organizers",
+    "merchantId": "m-lumina",
+    "merchantName": "Lumina Living & Kitchen",
+    "price": 1600,
+    "originalPrice": 2500,
+    "discountPercentage": 36,
+    "rating": 4.9,
+    "reviewCount": 3569,
+    "brand": "ZenithCraft",
+    "features": [
+      "Sustainable Solid Bamboo Construction",
+      "Integrated Phone & Tablet Charging Dock",
+      "Magnetic Hidden Cable Channels",
+      "Felt-Lined Stationery Trays"
+    ],
+    "description": "High performance desk organizers by Lumina Living & Kitchen, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 98,
+    "qualityScore": 83,
+    "offerScore": 98,
+    "merchantReliabilityScore": 87,
+    "tags": [
+      "organizer",
+      "desk",
+      "bamboo",
+      "workspace",
+      "study",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-72",
+    "name": "PrecisionDraw Active Palm-Rejection Stylus (Gen 2 / Matte Black)",
+    "category": "Education & Study",
+    "subcategory": "Stylus Pens",
+    "merchantId": "m-eduspark",
+    "merchantName": "EduSpark Digital Academy",
+    "price": 2050,
+    "originalPrice": 3100,
+    "discountPercentage": 34,
+    "rating": 4.1,
+    "reviewCount": 458,
+    "brand": "EduSpark",
+    "features": [
+      "Tilt-Sensitivity for Shading",
+      "Zero Lag 1.2mm POM Nib",
+      "Magnetic Wireless Snap Charging",
+      "10hr Continuous Writing"
+    ],
+    "description": "High performance stylus pens by EduSpark Digital Academy, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1585336261026-77884d5df68b?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 75,
+    "qualityScore": 96,
+    "offerScore": 98,
+    "merchantReliabilityScore": 90,
+    "tags": [
+      "stylus",
+      "tablet",
+      "drawing",
+      "notes",
+      "pencil",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-73",
+    "name": "HydraGlow Vitamin C + Hyaluronic Acid Serum Kit (Gen 2 / Matte Black)",
+    "category": "Beauty & Grooming",
+    "subcategory": "Skincare",
+    "merchantId": "m-stellarbooks",
+    "merchantName": "Stellar Press & Media",
+    "price": 1400,
+    "originalPrice": 2150,
+    "discountPercentage": 35,
+    "rating": 4.2,
+    "reviewCount": 547,
+    "brand": "PureGlow",
+    "features": [
+      "15% Stabilized L-Ascorbic Acid",
+      "Triple Molecular Weight Hyaluronic Acid",
+      "Dermatologically Tested",
+      "Cruelty-Free & Vegan"
+    ],
+    "description": "High performance skincare by Stellar Press & Media, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 86,
+    "qualityScore": 89,
+    "offerScore": 98,
+    "merchantReliabilityScore": 93,
+    "tags": [
+      "skincare",
+      "serum",
+      "vitamin-c",
+      "organic",
+      "glowing",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-74",
+    "name": "SonicClean Pro Magnetic Sonic Toothbrush (Gen 2 / Matte Black)",
+    "category": "Beauty & Grooming",
+    "subcategory": "Electric Toothbrushes",
+    "merchantId": "m-zenithcraft",
+    "merchantName": "Zenith Handcrafted Leather & EDC",
+    "price": 2350,
+    "originalPrice": 3550,
+    "discountPercentage": 34,
+    "rating": 4.3,
+    "reviewCount": 636,
+    "brand": "PureGlow",
+    "features": [
+      "40,000 Vibrations Per Minute Motor",
+      "DuPont Diamond Bristles (3 Heads Included)",
+      "Smart 2-Minute Quad Pacer Timer",
+      "60-Day Battery on Single Charge"
+    ],
+    "description": "High performance electric toothbrushes by Zenith Handcrafted Leather & EDC, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1559591937-e1032d699564?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 97,
+    "qualityScore": 82,
+    "offerScore": 98,
+    "merchantReliabilityScore": 96,
+    "tags": [
+      "toothbrush",
+      "sonic",
+      "dental",
+      "rechargeable",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-75",
+    "name": "Universal Principles of UI/UX & Interaction Design (Gen 2 / Matte Black)",
+    "category": "Books & Media",
+    "subcategory": "Design & Architecture",
+    "merchantId": "m-soundcraft",
+    "merchantName": "SoundCraft Audio Labs",
+    "price": 950,
+    "originalPrice": 1450,
+    "discountPercentage": 34,
+    "rating": 4.4,
+    "reviewCount": 725,
+    "brand": "Stellar Tech Press",
+    "features": [
+      "100 Key Usability Laws Illustrated",
+      "Cognitive Load Reduction Case Studies",
+      "Full Color Visual Layout Examples",
+      "Checklist for Product Audits"
+    ],
+    "description": "High performance design & architecture by SoundCraft Audio Labs, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 74,
+    "qualityScore": 95,
+    "offerScore": 98,
+    "merchantReliabilityScore": 83,
+    "tags": [
+      "book",
+      "design",
+      "ui-ux",
+      "product",
+      "psychology",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-76",
+    "name": "Mastering Full-Stack TypeScript & Cloud Microservices (Gen 2 / Matte Black)",
+    "category": "Books & Media",
+    "subcategory": "Tech & Coding",
+    "merchantId": "m-velocity",
+    "merchantName": "Velocity Sports & Athletics",
+    "price": 1300,
+    "originalPrice": 1950,
+    "discountPercentage": 33,
+    "rating": 4.5,
+    "reviewCount": 814,
+    "brand": "Stellar Tech Press",
+    "features": [
+      "Event-Driven Architecture with Kafka",
+      "Zero-Downtime Deployment Blueprints",
+      "End-to-End Type Safety Patterns",
+      "Production Observability Guide"
+    ],
+    "description": "High performance tech & coding by Velocity Sports & Athletics, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 85,
+    "qualityScore": 88,
+    "offerScore": 98,
+    "merchantReliabilityScore": 86,
+    "tags": [
+      "book",
+      "typescript",
+      "microservices",
+      "cloud",
+      "backend",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-77",
+    "name": "ThunderDock 12-in-1 40Gbps Dual 4K Hub (Gen 2 / Matte Black)",
+    "category": "Accessories",
+    "subcategory": "Cables & Docks",
+    "merchantId": "m-lumina",
+    "merchantName": "Lumina Living & Kitchen",
+    "price": 6500,
+    "originalPrice": 9700,
+    "discountPercentage": 33,
+    "rating": 4.6,
+    "reviewCount": 903,
+    "brand": "ByteTech",
+    "features": [
+      "40Gbps Thunderbolt 4 Controller",
+      "Dual 4K@60Hz HDMI & DisplayPort",
+      "SD / MicroSD UHS-II Card Reader",
+      "100W Pass-through Charging"
+    ],
+    "description": "High performance cables & docks by Lumina Living & Kitchen, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 96,
+    "qualityScore": 81,
+    "offerScore": 98,
+    "merchantReliabilityScore": 89,
+    "tags": [
+      "dock",
+      "usb-c",
+      "thunderbolt",
+      "hdmi",
+      "desk",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-78",
+    "name": "ArmorKevlar MagSafe Shockproof Phone Case (Gen 2 / Matte Black)",
+    "category": "Accessories",
+    "subcategory": "Cases",
+    "merchantId": "m-eduspark",
+    "merchantName": "EduSpark Digital Academy",
+    "price": 1350,
+    "originalPrice": 2050,
+    "discountPercentage": 34,
+    "rating": 4.7,
+    "reviewCount": 992,
+    "brand": "NexusFlow",
+    "features": [
+      "Real 1500D Aramid Fiber Weave",
+      "10ft Military Drop Certified",
+      "Ultra-Slim 0.9mm Profile",
+      "Reinforced Aluminum Camera Ring"
+    ],
+    "description": "High performance cases by EduSpark Digital Academy, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 73,
+    "qualityScore": 94,
+    "offerScore": 98,
+    "merchantReliabilityScore": 92,
+    "tags": [
+      "case",
+      "phone",
+      "magsafe",
+      "kevlar",
+      "protection",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-79",
+    "name": "UltraClear 27-inch 4K IPS Ergonomic Monitor (Gen 3 / Space Gray)",
+    "category": "Electronics",
+    "subcategory": "Monitors",
+    "merchantId": "m-pureglow",
+    "merchantName": "PureGlow Organics & Grooming",
+    "price": 32200,
+    "originalPrice": 41050,
+    "discountPercentage": 22,
+    "rating": 4.8,
+    "reviewCount": 1081,
+    "brand": "VisionPro",
+    "features": [
+      "4K UHD 3840x2160",
+      "USB-C 90W PD Video Dock",
+      "100% sRGB Color Accuracy",
+      "Pivot & Height Adjust Stand"
+    ],
+    "description": "High performance monitors by PureGlow Organics & Grooming, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 84,
+    "qualityScore": 87,
+    "offerScore": 87,
+    "merchantReliabilityScore": 95,
+    "tags": [
+      "monitor",
+      "4k",
+      "ips",
+      "coding",
+      "hdr",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-80",
+    "name": "AcousticBeam Spatial Dolby Soundbar (Gen 3 / Space Gray)",
+    "category": "Electronics",
+    "subcategory": "Audio",
+    "merchantId": "m-urbanfit",
+    "merchantName": "UrbanFit Activewear",
+    "price": 11600,
+    "originalPrice": 17400,
+    "discountPercentage": 33,
+    "rating": 4.9,
+    "reviewCount": 1170,
+    "brand": "SoundCraft",
+    "features": [
+      "Dolby Atmos 3.1.2 Virtual",
+      "Wireless Subwoofer 150W",
+      "eARC HDMI 2.1",
+      "Optical & Bluetooth 5.3"
+    ],
+    "description": "High performance audio by UrbanFit Activewear, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 95,
+    "qualityScore": 80,
+    "offerScore": 98,
+    "merchantReliabilityScore": 82,
+    "tags": [
+      "soundbar",
+      "dolby",
+      "audio",
+      "tv",
+      "bass",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-81",
+    "name": "PulseMax Pro GPS Smartwatch (Gen 3 / Space Gray)",
+    "category": "Electronics",
+    "subcategory": "Wearables",
+    "merchantId": "m-nexusflow",
+    "merchantName": "NexusFlow IoT & Gadgets",
+    "price": 6400,
+    "originalPrice": 10450,
+    "discountPercentage": 39,
+    "rating": 4.1,
+    "reviewCount": 1259,
+    "brand": "Velocity",
+    "features": [
+      "1.43-inch AMOLED Display",
+      "Dual-Band Multi-Satellite GPS",
+      "SpO2 & HRV Stress Tracker",
+      "14-Day Battery"
+    ],
+    "description": "High performance wearables by NexusFlow IoT & Gadgets, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 72,
+    "qualityScore": 93,
+    "offerScore": 98,
+    "merchantReliabilityScore": 85,
+    "tags": [
+      "smartwatch",
+      "fitness",
+      "gps",
+      "heart-rate",
+      "amoled",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-82",
+    "name": "QuantumX 5G Fast-Charging Smartphone (Gen 3 / Space Gray)",
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "merchantId": "m-bytetech",
+    "merchantName": "ByteTech Computing",
+    "price": 33300,
+    "originalPrice": 39950,
+    "discountPercentage": 17,
+    "rating": 4.2,
+    "reviewCount": 1348,
+    "brand": "ByteTech",
+    "features": [
+      "Dimensity 8200 Ultra Processor",
+      "120W HyperCharge (0-100 in 19m)",
+      "50MP OIS Sony Sensor",
+      "144Hz AMOLED Display"
+    ],
+    "description": "High performance smartphones by ByteTech Computing, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 83,
+    "qualityScore": 86,
+    "offerScore": 82,
+    "merchantReliabilityScore": 88,
+    "tags": [
+      "smartphone",
+      "5g",
+      "fast-charging",
+      "camera",
+      "oled",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-83",
+    "name": "StudioPro Open-Back Reference Headphones (Gen 3 / Space Gray)",
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "merchantId": "m-aerotravel",
+    "merchantName": "AeroTravel Expeditions",
+    "price": 8100,
+    "originalPrice": 11600,
+    "discountPercentage": 30,
+    "rating": 4.3,
+    "reviewCount": 1437,
+    "brand": "SoundCraft",
+    "features": [
+      "53mm Neodymium Drivers",
+      "Open-Back Spatial Soundstage",
+      "Velour Breathable Pads",
+      "Oxygen-Free Copper Cable"
+    ],
+    "description": "High performance headphones by AeroTravel Expeditions, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 94,
+    "qualityScore": 99,
+    "offerScore": 95,
+    "merchantReliabilityScore": 91,
+    "tags": [
+      "headphones",
+      "open-back",
+      "reference",
+      "mixing",
+      "hifi",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-84",
+    "name": "TravelPod Active Noise Cancelling Earphones (Gen 3 / Space Gray)",
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "merchantId": "m-horizon",
+    "merchantName": "Horizon Gaming Gears",
+    "price": 5550,
+    "originalPrice": 8100,
+    "discountPercentage": 31,
+    "rating": 4.4,
+    "reviewCount": 1526,
+    "brand": "AeroTravel",
+    "features": [
+      "Hybrid 38dB ANC",
+      "Compact Metal Charging Pill",
+      "Wind-Noise Suppression",
+      "36hr Battery"
+    ],
+    "description": "High performance headphones by Horizon Gaming Gears, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 71,
+    "qualityScore": 92,
+    "offerScore": 96,
+    "merchantReliabilityScore": 94,
+    "tags": [
+      "earbuds",
+      "anc",
+      "travel",
+      "wireless",
+      "pocket",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-85",
+    "name": "FitPulse BioTrack Activity Band (Gen 3 / Space Gray)",
+    "category": "Fitness & Sports",
+    "subcategory": "Smart Bands",
+    "merchantId": "m-pureglow",
+    "merchantName": "PureGlow Organics & Grooming",
+    "price": 2750,
+    "originalPrice": 4450,
+    "discountPercentage": 38,
+    "rating": 4.5,
+    "reviewCount": 1615,
+    "brand": "Velocity",
+    "features": [
+      "Continuous Sleep Staging & REM",
+      "5ATM Swimming Waterproof",
+      "100+ Workout Modes",
+      "OLED Curved Screen"
+    ],
+    "description": "High performance smart bands by PureGlow Organics & Grooming, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1576243345690-4e4b79b63288?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 82,
+    "qualityScore": 85,
+    "offerScore": 98,
+    "merchantReliabilityScore": 97,
+    "tags": [
+      "fitness-band",
+      "sleep-tracker",
+      "waterproof",
+      "heart-rate",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-86",
+    "name": "IronGrip Adjustable Dumbbell Set (2.5kg - 24kg) (Gen 3 / Space Gray)",
+    "category": "Fitness & Sports",
+    "subcategory": "Gym Gear",
+    "merchantId": "m-urbanfit",
+    "merchantName": "UrbanFit Activewear",
+    "price": 13900,
+    "originalPrice": 19700,
+    "discountPercentage": 29,
+    "rating": 4.6,
+    "reviewCount": 1704,
+    "brand": "Velocity",
+    "features": [
+      "Quick-Turn Dial Weight Selector",
+      "Laser-Cut Steel Plates",
+      "Space Saving Single Base Stand",
+      "Anti-Slip Knurled Handle"
+    ],
+    "description": "High performance gym gear by UrbanFit Activewear, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 93,
+    "qualityScore": 98,
+    "offerScore": 94,
+    "merchantReliabilityScore": 84,
+    "tags": [
+      "dumbbells",
+      "weights",
+      "home-gym",
+      "adjustable",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-87",
+    "name": "ZenMat Eco Natural Cork Yoga Mat (Gen 3 / Space Gray)",
+    "category": "Fitness & Sports",
+    "subcategory": "Yoga & Mats",
+    "merchantId": "m-nexusflow",
+    "merchantName": "NexusFlow IoT & Gadgets",
+    "price": 2200,
+    "originalPrice": 3500,
+    "discountPercentage": 37,
+    "rating": 4.7,
+    "reviewCount": 1793,
+    "brand": "PureGlow",
+    "features": [
+      "Organic Antimicrobial Cork Surface",
+      "Natural Tree Rubber Non-Slip Base",
+      "Body Alignment Laser Guidelines",
+      "6mm High Cushioning"
+    ],
+    "description": "High performance yoga & mats by NexusFlow IoT & Gadgets, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 70,
+    "qualityScore": 91,
+    "offerScore": 98,
+    "merchantReliabilityScore": 87,
+    "tags": [
+      "yoga",
+      "mat",
+      "cork",
+      "non-slip",
+      "eco-friendly",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-88",
+    "name": "SprintPro Lightweight Track Running Shoes (Gen 3 / Space Gray)",
+    "category": "Fitness & Sports",
+    "subcategory": "Running Shoes",
+    "merchantId": "m-bytetech",
+    "merchantName": "ByteTech Computing",
+    "price": 4450,
+    "originalPrice": 6100,
+    "discountPercentage": 27,
+    "rating": 4.8,
+    "reviewCount": 1882,
+    "brand": "Velocity",
+    "features": [
+      "Micro-mesh Upper 180g",
+      "Responsive Pebax Foam",
+      "Heel Lockdown Counter",
+      "Breathable Liner"
+    ],
+    "description": "High performance running shoes by ByteTech Computing, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 81,
+    "qualityScore": 84,
+    "offerScore": 92,
+    "merchantReliabilityScore": 90,
+    "tags": [
+      "running",
+      "shoes",
+      "lightweight",
+      "sprint",
+      "mesh",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-89",
+    "name": "LuminaBeam Smart Eye-Care Architectural Lamp (Gen 3 / Space Gray)",
+    "category": "Home & Kitchen",
+    "subcategory": "Desk Lamps",
+    "merchantId": "m-aerotravel",
+    "merchantName": "AeroTravel Expeditions",
+    "price": 3500,
+    "originalPrice": 5200,
+    "discountPercentage": 33,
+    "rating": 4.9,
+    "reviewCount": 1971,
+    "brand": "Lumina",
+    "features": [
+      "Ra95 High Color Rendering Index",
+      "Auto-Dimming Ambient Sensor",
+      "Clamp Mount Flexible Arm",
+      "Stepless Color Temperature Dial"
+    ],
+    "description": "High performance desk lamps by AeroTravel Expeditions, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1534349762230-e0cadf78f5da?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 92,
+    "qualityScore": 97,
+    "offerScore": 98,
+    "merchantReliabilityScore": 93,
+    "tags": [
+      "lamp",
+      "desk",
+      "eye-care",
+      "lighting",
+      "home-office",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-90",
+    "name": "ClassicGrind Manual Burr Coffee Grinder (Gen 3 / Space Gray)",
+    "category": "Home & Kitchen",
+    "subcategory": "Espresso Makers",
+    "merchantId": "m-horizon",
+    "merchantName": "Horizon Gaming Gears",
+    "price": 2900,
+    "originalPrice": 4050,
+    "discountPercentage": 28,
+    "rating": 4.1,
+    "reviewCount": 2060,
+    "brand": "Lumina",
+    "features": [
+      "CNC Stainless Steel 38mm Conical Burrs",
+      "Dual Bearing Stability Shaft",
+      "30 Click Micro-adjust Dial",
+      "Solid Walnut Knob"
+    ],
+    "description": "High performance espresso makers by Horizon Gaming Gears, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 69,
+    "qualityScore": 90,
+    "offerScore": 93,
+    "merchantReliabilityScore": 96,
+    "tags": [
+      "coffee",
+      "grinder",
+      "burr",
+      "manual",
+      "espresso",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-91",
+    "name": "PowerSense Matter Smart Energy Monitoring Plug (Pack of 2) (Gen 3 / Space Gray)",
+    "category": "Home & Kitchen",
+    "subcategory": "Smart Plugs",
+    "merchantId": "m-pureglow",
+    "merchantName": "PureGlow Organics & Grooming",
+    "price": 1750,
+    "originalPrice": 2750,
+    "discountPercentage": 36,
+    "rating": 4.2,
+    "reviewCount": 2149,
+    "brand": "NexusFlow",
+    "features": [
+      "Matter & Apple HomeKit / Alexa Certified",
+      "Real-time kWh Cost Calculator",
+      "Surge Protection 16A",
+      "Automated Scheduling"
+    ],
+    "description": "High performance smart plugs by PureGlow Organics & Grooming, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1558002038-1055907df827?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 80,
+    "qualityScore": 83,
+    "offerScore": 98,
+    "merchantReliabilityScore": 83,
+    "tags": [
+      "smart-home",
+      "plug",
+      "energy-monitor",
+      "wifi",
+      "matter",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-92",
+    "name": "VortexSpatial 7.1 Wireless Gaming Headset (Gen 3 / Space Gray)",
+    "category": "Gaming",
+    "subcategory": "Headsets",
+    "merchantId": "m-urbanfit",
+    "merchantName": "UrbanFit Activewear",
+    "price": 6400,
+    "originalPrice": 9300,
+    "discountPercentage": 31,
+    "rating": 4.3,
+    "reviewCount": 2238,
+    "brand": "Horizon",
+    "features": [
+      "50mm Titanium Drivers",
+      "Broadcast Quality Detachable Cardioid Mic",
+      "Low-Latency 2.4Ghz Dongle",
+      "Cooling Gel Memory Foam Pads"
+    ],
+    "description": "High performance headsets by UrbanFit Activewear, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 91,
+    "qualityScore": 96,
+    "offerScore": 96,
+    "merchantReliabilityScore": 86,
+    "tags": [
+      "gaming",
+      "headset",
+      "spatial-audio",
+      "mic",
+      "wireless",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-93",
+    "name": "ErgoThrone Pro Lumbar Gaming Chair (Gen 3 / Space Gray)",
+    "category": "Gaming",
+    "subcategory": "Chairs",
+    "merchantId": "m-nexusflow",
+    "merchantName": "NexusFlow IoT & Gadgets",
+    "price": 17400,
+    "originalPrice": 25500,
+    "discountPercentage": 32,
+    "rating": 4.4,
+    "reviewCount": 2327,
+    "brand": "Horizon",
+    "features": [
+      "Adaptive Dynamic Lumbar Support",
+      "4D Armrests with Metal Mechanism",
+      "Breathable CoolMesh Fabric",
+      "Heavy Duty Class 4 Gas Lift"
+    ],
+    "description": "High performance chairs by NexusFlow IoT & Gadgets, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 68,
+    "qualityScore": 89,
+    "offerScore": 97,
+    "merchantReliabilityScore": 89,
+    "tags": [
+      "chair",
+      "ergonomic",
+      "lumbar",
+      "gaming",
+      "office",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-94",
+    "name": "VoyagerPro 45L Waterproof Duffel Weekender (Gen 3 / Space Gray)",
+    "category": "Travel & Luggage",
+    "subcategory": "Duffel Bags",
+    "merchantId": "m-bytetech",
+    "merchantName": "ByteTech Computing",
+    "price": 3350,
+    "originalPrice": 5000,
+    "discountPercentage": 33,
+    "rating": 4.5,
+    "reviewCount": 2416,
+    "brand": "AeroTravel",
+    "features": [
+      "TPU Coated Tarpaulin Construction",
+      "Hideaway Backpack Straps",
+      "Ventilated Shoe Pocket",
+      "Heavy Duty YKK Water-Resistant Zips"
+    ],
+    "description": "High performance duffel bags by ByteTech Computing, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 79,
+    "qualityScore": 82,
+    "offerScore": 98,
+    "merchantReliabilityScore": 92,
+    "tags": [
+      "duffel",
+      "travel",
+      "waterproof",
+      "weekender",
+      "gym",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-95",
+    "name": "CloudForm Ergonomic Memory Foam Travel Pillow (Gen 3 / Space Gray)",
+    "category": "Travel & Luggage",
+    "subcategory": "Neck Pillows",
+    "merchantId": "m-aerotravel",
+    "merchantName": "AeroTravel Expeditions",
+    "price": 1500,
+    "originalPrice": 2300,
+    "discountPercentage": 35,
+    "rating": 4.6,
+    "reviewCount": 2505,
+    "brand": "AeroTravel",
+    "features": [
+      "360° Chin & Neck Support Core",
+      "Cooling Silk Washable Cover",
+      "Rolls into 1/3 Size Travel Pouch",
+      "Earphone Cutout Design"
+    ],
+    "description": "High performance neck pillows by AeroTravel Expeditions, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 90,
+    "qualityScore": 95,
+    "offerScore": 98,
+    "merchantReliabilityScore": 95,
+    "tags": [
+      "pillow",
+      "travel",
+      "memory-foam",
+      "flight",
+      "comfort",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-96",
+    "name": "ZenDesk Modular Bamboo Tech Organizer (Gen 3 / Space Gray)",
+    "category": "Education & Study",
+    "subcategory": "Desk Organizers",
+    "merchantId": "m-horizon",
+    "merchantName": "Horizon Gaming Gears",
+    "price": 1750,
+    "originalPrice": 2650,
+    "discountPercentage": 34,
+    "rating": 4.7,
+    "reviewCount": 2594,
+    "brand": "ZenithCraft",
+    "features": [
+      "Sustainable Solid Bamboo Construction",
+      "Integrated Phone & Tablet Charging Dock",
+      "Magnetic Hidden Cable Channels",
+      "Felt-Lined Stationery Trays"
+    ],
+    "description": "High performance desk organizers by Horizon Gaming Gears, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 67,
+    "qualityScore": 88,
+    "offerScore": 98,
+    "merchantReliabilityScore": 82,
+    "tags": [
+      "organizer",
+      "desk",
+      "bamboo",
+      "workspace",
+      "study",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-97",
+    "name": "PrecisionDraw Active Palm-Rejection Stylus (Gen 3 / Space Gray)",
+    "category": "Education & Study",
+    "subcategory": "Stylus Pens",
+    "merchantId": "m-pureglow",
+    "merchantName": "PureGlow Organics & Grooming",
+    "price": 2200,
+    "originalPrice": 3350,
+    "discountPercentage": 34,
+    "rating": 4.8,
+    "reviewCount": 2683,
+    "brand": "EduSpark",
+    "features": [
+      "Tilt-Sensitivity for Shading",
+      "Zero Lag 1.2mm POM Nib",
+      "Magnetic Wireless Snap Charging",
+      "10hr Continuous Writing"
+    ],
+    "description": "High performance stylus pens by PureGlow Organics & Grooming, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1585336261026-77884d5df68b?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 78,
+    "qualityScore": 81,
+    "offerScore": 98,
+    "merchantReliabilityScore": 85,
+    "tags": [
+      "stylus",
+      "tablet",
+      "drawing",
+      "notes",
+      "pencil",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-98",
+    "name": "HydraGlow Vitamin C + Hyaluronic Acid Serum Kit (Gen 3 / Space Gray)",
+    "category": "Beauty & Grooming",
+    "subcategory": "Skincare",
+    "merchantId": "m-urbanfit",
+    "merchantName": "UrbanFit Activewear",
+    "price": 1500,
+    "originalPrice": 2300,
+    "discountPercentage": 35,
+    "rating": 4.9,
+    "reviewCount": 2772,
+    "brand": "PureGlow",
+    "features": [
+      "15% Stabilized L-Ascorbic Acid",
+      "Triple Molecular Weight Hyaluronic Acid",
+      "Dermatologically Tested",
+      "Cruelty-Free & Vegan"
+    ],
+    "description": "High performance skincare by UrbanFit Activewear, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 89,
+    "qualityScore": 94,
+    "offerScore": 98,
+    "merchantReliabilityScore": 88,
+    "tags": [
+      "skincare",
+      "serum",
+      "vitamin-c",
+      "organic",
+      "glowing",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-99",
+    "name": "SonicClean Pro Magnetic Sonic Toothbrush (Gen 3 / Space Gray)",
+    "category": "Beauty & Grooming",
+    "subcategory": "Electric Toothbrushes",
+    "merchantId": "m-nexusflow",
+    "merchantName": "NexusFlow IoT & Gadgets",
+    "price": 2550,
+    "originalPrice": 3850,
+    "discountPercentage": 34,
+    "rating": 4.1,
+    "reviewCount": 2861,
+    "brand": "PureGlow",
+    "features": [
+      "40,000 Vibrations Per Minute Motor",
+      "DuPont Diamond Bristles (3 Heads Included)",
+      "Smart 2-Minute Quad Pacer Timer",
+      "60-Day Battery on Single Charge"
+    ],
+    "description": "High performance electric toothbrushes by NexusFlow IoT & Gadgets, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1559591937-e1032d699564?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 66,
+    "qualityScore": 87,
+    "offerScore": 98,
+    "merchantReliabilityScore": 91,
+    "tags": [
+      "toothbrush",
+      "sonic",
+      "dental",
+      "rechargeable",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-100",
+    "name": "Universal Principles of UI/UX & Interaction Design (Gen 3 / Space Gray)",
+    "category": "Books & Media",
+    "subcategory": "Design & Architecture",
+    "merchantId": "m-bytetech",
+    "merchantName": "ByteTech Computing",
+    "price": 1000,
+    "originalPrice": 1550,
+    "discountPercentage": 35,
+    "rating": 4.2,
+    "reviewCount": 2950,
+    "brand": "Stellar Tech Press",
+    "features": [
+      "100 Key Usability Laws Illustrated",
+      "Cognitive Load Reduction Case Studies",
+      "Full Color Visual Layout Examples",
+      "Checklist for Product Audits"
+    ],
+    "description": "High performance design & architecture by ByteTech Computing, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 77,
+    "qualityScore": 80,
+    "offerScore": 98,
+    "merchantReliabilityScore": 94,
+    "tags": [
+      "book",
+      "design",
+      "ui-ux",
+      "product",
+      "psychology",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-101",
+    "name": "Mastering Full-Stack TypeScript & Cloud Microservices (Gen 3 / Space Gray)",
+    "category": "Books & Media",
+    "subcategory": "Tech & Coding",
+    "merchantId": "m-aerotravel",
+    "merchantName": "AeroTravel Expeditions",
+    "price": 1400,
+    "originalPrice": 2100,
+    "discountPercentage": 33,
+    "rating": 4.3,
+    "reviewCount": 3039,
+    "brand": "Stellar Tech Press",
+    "features": [
+      "Event-Driven Architecture with Kafka",
+      "Zero-Downtime Deployment Blueprints",
+      "End-to-End Type Safety Patterns",
+      "Production Observability Guide"
+    ],
+    "description": "High performance tech & coding by AeroTravel Expeditions, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 88,
+    "qualityScore": 93,
+    "offerScore": 98,
+    "merchantReliabilityScore": 97,
+    "tags": [
+      "book",
+      "typescript",
+      "microservices",
+      "cloud",
+      "backend",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-102",
+    "name": "ThunderDock 12-in-1 40Gbps Dual 4K Hub (Gen 3 / Space Gray)",
+    "category": "Accessories",
+    "subcategory": "Cables & Docks",
+    "merchantId": "m-horizon",
+    "merchantName": "Horizon Gaming Gears",
+    "price": 6950,
+    "originalPrice": 10450,
+    "discountPercentage": 33,
+    "rating": 4.4,
+    "reviewCount": 3128,
+    "brand": "ByteTech",
+    "features": [
+      "40Gbps Thunderbolt 4 Controller",
+      "Dual 4K@60Hz HDMI & DisplayPort",
+      "SD / MicroSD UHS-II Card Reader",
+      "100W Pass-through Charging"
+    ],
+    "description": "High performance cables & docks by Horizon Gaming Gears, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 65,
+    "qualityScore": 86,
+    "offerScore": 98,
+    "merchantReliabilityScore": 84,
+    "tags": [
+      "dock",
+      "usb-c",
+      "thunderbolt",
+      "hdmi",
+      "desk",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-103",
+    "name": "ArmorKevlar MagSafe Shockproof Phone Case (Gen 3 / Space Gray)",
+    "category": "Accessories",
+    "subcategory": "Cases",
+    "merchantId": "m-pureglow",
+    "merchantName": "PureGlow Organics & Grooming",
+    "price": 1450,
+    "originalPrice": 2200,
+    "discountPercentage": 34,
+    "rating": 4.5,
+    "reviewCount": 3217,
+    "brand": "NexusFlow",
+    "features": [
+      "Real 1500D Aramid Fiber Weave",
+      "10ft Military Drop Certified",
+      "Ultra-Slim 0.9mm Profile",
+      "Reinforced Aluminum Camera Ring"
+    ],
+    "description": "High performance cases by PureGlow Organics & Grooming, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 76,
+    "qualityScore": 99,
+    "offerScore": 98,
+    "merchantReliabilityScore": 87,
+    "tags": [
+      "case",
+      "phone",
+      "magsafe",
+      "kevlar",
+      "protection",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-104",
+    "name": "UltraClear 27-inch 4K IPS Ergonomic Monitor (Gen 4 / Matte Black)",
+    "category": "Electronics",
+    "subcategory": "Monitors",
+    "merchantId": "m-stellarbooks",
+    "merchantName": "Stellar Press & Media",
+    "price": 34500,
+    "originalPrice": 44050,
+    "discountPercentage": 22,
+    "rating": 4.6,
+    "reviewCount": 3306,
+    "brand": "VisionPro",
+    "features": [
+      "4K UHD 3840x2160",
+      "USB-C 90W PD Video Dock",
+      "100% sRGB Color Accuracy",
+      "Pivot & Height Adjust Stand"
+    ],
+    "description": "High performance monitors by Stellar Press & Media, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 87,
+    "qualityScore": 92,
+    "offerScore": 87,
+    "merchantReliabilityScore": 90,
+    "tags": [
+      "monitor",
+      "4k",
+      "ips",
+      "coding",
+      "hdr",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-105",
+    "name": "AcousticBeam Spatial Dolby Soundbar (Gen 4 / Matte Black)",
+    "category": "Electronics",
+    "subcategory": "Audio",
+    "merchantId": "m-zenithcraft",
+    "merchantName": "Zenith Handcrafted Leather & EDC",
+    "price": 12400,
+    "originalPrice": 18600,
+    "discountPercentage": 33,
+    "rating": 4.7,
+    "reviewCount": 3395,
+    "brand": "SoundCraft",
+    "features": [
+      "Dolby Atmos 3.1.2 Virtual",
+      "Wireless Subwoofer 150W",
+      "eARC HDMI 2.1",
+      "Optical & Bluetooth 5.3"
+    ],
+    "description": "High performance audio by Zenith Handcrafted Leather & EDC, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 77,
+    "recencyScore": 98,
+    "qualityScore": 85,
+    "offerScore": 98,
+    "merchantReliabilityScore": 93,
+    "tags": [
+      "soundbar",
+      "dolby",
+      "audio",
+      "tv",
+      "bass",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-106",
+    "name": "PulseMax Pro GPS Smartwatch (Gen 4 / Matte Black)",
+    "category": "Electronics",
+    "subcategory": "Wearables",
+    "merchantId": "m-soundcraft",
+    "merchantName": "SoundCraft Audio Labs",
+    "price": 6800,
+    "originalPrice": 11150,
+    "discountPercentage": 39,
+    "rating": 4.8,
+    "reviewCount": 3484,
+    "brand": "Velocity",
+    "features": [
+      "1.43-inch AMOLED Display",
+      "Dual-Band Multi-Satellite GPS",
+      "SpO2 & HRV Stress Tracker",
+      "14-Day Battery"
+    ],
+    "description": "High performance wearables by SoundCraft Audio Labs, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 84,
+    "recencyScore": 75,
+    "qualityScore": 98,
+    "offerScore": 98,
+    "merchantReliabilityScore": 96,
+    "tags": [
+      "smartwatch",
+      "fitness",
+      "gps",
+      "heart-rate",
+      "amoled",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-107",
+    "name": "QuantumX 5G Fast-Charging Smartphone (Gen 4 / Matte Black)",
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "merchantId": "m-velocity",
+    "merchantName": "Velocity Sports & Athletics",
+    "price": 35700,
+    "originalPrice": 42850,
+    "discountPercentage": 17,
+    "rating": 4.9,
+    "reviewCount": 3573,
+    "brand": "ByteTech",
+    "features": [
+      "Dimensity 8200 Ultra Processor",
+      "120W HyperCharge (0-100 in 19m)",
+      "50MP OIS Sony Sensor",
+      "144Hz AMOLED Display"
+    ],
+    "description": "High performance smartphones by Velocity Sports & Athletics, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 91,
+    "recencyScore": 86,
+    "qualityScore": 91,
+    "offerScore": 82,
+    "merchantReliabilityScore": 83,
+    "tags": [
+      "smartphone",
+      "5g",
+      "fast-charging",
+      "camera",
+      "oled",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  },
+  {
+    "id": "prod-gen-108",
+    "name": "StudioPro Open-Back Reference Headphones (Gen 4 / Matte Black)",
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "merchantId": "m-lumina",
+    "merchantName": "Lumina Living & Kitchen",
+    "price": 8700,
+    "originalPrice": 12400,
+    "discountPercentage": 30,
+    "rating": 4.1,
+    "reviewCount": 462,
+    "brand": "SoundCraft",
+    "features": [
+      "53mm Neodymium Drivers",
+      "Open-Back Spatial Soundstage",
+      "Velour Breathable Pads",
+      "Oxygen-Free Copper Cable"
+    ],
+    "description": "High performance headphones by Lumina Living & Kitchen, rated for exceptional durability and daily value.",
+    "imageUrl": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&auto=format&fit=crop&q=80",
+    "inStock": true,
+    "popularityScore": 70,
+    "recencyScore": 97,
+    "qualityScore": 84,
+    "offerScore": 95,
+    "merchantReliabilityScore": 86,
+    "tags": [
+      "headphones",
+      "open-back",
+      "reference",
+      "mixing",
+      "hifi",
+      "featured",
+      "verified"
+    ],
+    "targetAudience": [
+      "Enthusiasts",
+      "Professionals"
+    ],
+    "useCases": [
+      "Daily productivity",
+      "Personal lifestyle"
+    ]
+  }
+]

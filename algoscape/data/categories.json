@@ -1,0 +1,141 @@
+[
+  {
+    "id": "electronics",
+    "name": "Electronics",
+    "icon": "Headphones",
+    "subcategories": [
+      "Headphones",
+      "Laptops",
+      "Smartphones",
+      "Audio",
+      "Monitors",
+      "Wearables"
+    ],
+    "description": "Personal audio, computing, high-performance peripherals and displays.",
+    "averagePrice": 12500
+  },
+  {
+    "id": "fitness",
+    "name": "Fitness & Sports",
+    "icon": "Activity",
+    "subcategories": [
+      "Running Shoes",
+      "Smart Bands",
+      "Gym Gear",
+      "Hydration",
+      "Yoga & Mats"
+    ],
+    "description": "Performance footwear, activity trackers, and ergonomic athletic apparel.",
+    "averagePrice": 4200
+  },
+  {
+    "id": "travel",
+    "name": "Travel & Luggage",
+    "icon": "Luggage",
+    "subcategories": [
+      "Backpacks",
+      "Duffel Bags",
+      "Travel Accessories",
+      "Power Banks",
+      "Neck Pillows"
+    ],
+    "description": "Durable gear for commute, transit, international flights, and weekend getaways.",
+    "averagePrice": 3800
+  },
+  {
+    "id": "home",
+    "name": "Home & Kitchen",
+    "icon": "Coffee",
+    "subcategories": [
+      "Espresso Makers",
+      "Air Purifiers",
+      "Desk Lamps",
+      "Smart Plugs",
+      "Cookware"
+    ],
+    "description": "Modern lifestyle appliances, workspace lighting, and kitchen essentials.",
+    "averagePrice": 6500
+  },
+  {
+    "id": "gaming",
+    "name": "Gaming",
+    "icon": "Gamepad2",
+    "subcategories": [
+      "Mechanical Keyboards",
+      "Gaming Mice",
+      "Headsets",
+      "Controllers",
+      "Chairs"
+    ],
+    "description": "High-precision latency-free controllers, tactile switches, and spatial audio headsets.",
+    "averagePrice": 7800
+  },
+  {
+    "id": "fashion",
+    "name": "Fashion & Apparel",
+    "icon": "Shirt",
+    "subcategories": [
+      "Jackets",
+      "Athleisure",
+      "Footwear",
+      "Watches",
+      "Sunglasses"
+    ],
+    "description": "Contemporary apparel, sustainable materials, all-weather jackets, and chronographs.",
+    "averagePrice": 3200
+  },
+  {
+    "id": "education",
+    "name": "Education & Study",
+    "icon": "BookOpen",
+    "subcategories": [
+      "Tablets",
+      "Stylus Pens",
+      "E-Readers",
+      "Desk Organizers",
+      "Reference Sets"
+    ],
+    "description": "Productivity tablets, blue-light filtering e-readers, and student notebooks.",
+    "averagePrice": 18000
+  },
+  {
+    "id": "beauty",
+    "name": "Beauty & Grooming",
+    "icon": "Sparkles",
+    "subcategories": [
+      "Skincare",
+      "Beard Trimmers",
+      "Hair Dryers",
+      "Electric Toothbrushes"
+    ],
+    "description": "Precision grooming gadgets, dermatological serums, and oral care.",
+    "averagePrice": 2400
+  },
+  {
+    "id": "books",
+    "name": "Books & Media",
+    "icon": "Library",
+    "subcategories": [
+      "Tech & Coding",
+      "Business & Growth",
+      "Fiction",
+      "Design & Architecture"
+    ],
+    "description": "Bestselling software architecture, startup playbooks, and design guides.",
+    "averagePrice": 850
+  },
+  {
+    "id": "accessories",
+    "name": "Accessories",
+    "icon": "Watch",
+    "subcategories": [
+      "Wallets",
+      "Keychains",
+      "Cables & Docks",
+      "Screen Protectors",
+      "Cases"
+    ],
+    "description": "RFID blocking wallets, braided thunderbolt cables, and magnetic docks.",
+    "averagePrice": 1400
+  }
+]

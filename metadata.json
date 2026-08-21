@@ -1,0 +1,6 @@
+{
+  "name": "AlgoScape - Explainable AI Commerce & Growth Engine",
+  "description": "Explainable AI for Agentic Product Discovery, Growth & Commerce. Interactive AI shopping agent, deterministic ranking scoring, counterfactual fairness audit, 3D commerce graph, and growth simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
